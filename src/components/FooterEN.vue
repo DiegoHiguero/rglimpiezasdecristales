@@ -52,6 +52,12 @@
                 <span>Toucanet.fr</span>
               </a>
             </li>
+            <li class="ft-friend-item">
+              <a href="https://buyst.es/" target="_blank" rel="nofollow noopener noreferrer" class="ft-friend-link">
+                <img src="../assets/img/buyst-logo.png" alt="" class="ft-friend-logo ft-friend-logo--claro" />
+                <span>Buyst.es</span>
+              </a>
+            </li>
           </ul>
         </div>
       </div>
@@ -134,7 +140,9 @@ footer { margin: 0 15px 15px; font-family: 'Raleway', sans-serif; }
 .ft-friend-item { display: block !important; }
 .ft-friend-link { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #94a3b8; transition: color 0.2s; }
 .ft-friend-link:hover { color: var(--white); }
-.ft-friend-logo { width: 28px; height: 28px; border-radius: 6px; object-fit: contain; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.1); padding: 3px; flex-shrink: 0; }
+.ft-friend-logo { width: 40px; height: 28px; border-radius: 6px; object-fit: contain; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.1); padding: 3px; flex-shrink: 0; }
+/* Logo verde oscuro: sobre fondo blanco para que se lea en el pie oscuro */
+.ft-friend-logo--claro { background: #fff; border-color: #fff; padding: 2px 3px; }
 .ft-divider { height: 1px; background: rgba(255,255,255,0.06); margin-bottom: 22px; }
 .ft-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
 .ft-copy, .ft-location { font-size: 0.75rem; color: #94a3b8; }
