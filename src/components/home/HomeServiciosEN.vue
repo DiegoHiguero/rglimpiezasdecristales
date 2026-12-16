@@ -51,7 +51,7 @@
             <span class="svc-icon svc-icon--green"><font-awesome-icon :icon="['fas', 'house']" /></span>
             <h3 class="svc-name">Houses and flats</h3>
           </div>
-          <p class="svc-desc">Sparkling houses and flats. Windows, balconies and terraces with the utmost care.</p>
+          <p class="svc-desc">Flats, houses and <router-link to="/limpieza-cristales-viviendas-premium">luxury villas</router-link>. Windows, balconies and terraces with the utmost care.</p>
           <ul class="svc-list">
             <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Interior and exterior included</li>
             <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Frames, seals and railings</li>

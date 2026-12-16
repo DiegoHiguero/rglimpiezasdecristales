@@ -51,7 +51,7 @@
             <span class="svc-icon svc-icon--green"><font-awesome-icon :icon="['fas', 'house']" /></span>
             <h3 class="svc-name">Casas y apartamentos</h3>
           </div>
-          <p class="svc-desc">Casas y pisos relucientes. Cristales, balcones y terrazas con la máxima dedicación.</p>
+          <p class="svc-desc">Pisos, casas y <router-link to="/limpieza-cristales-viviendas-premium">chalets premium</router-link>. Cristales, balcones y terrazas con la máxima dedicación.</p>
           <ul class="svc-list">
             <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Interior y exterior incluidos</li>
             <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Marcos, juntas y barandillas</li>

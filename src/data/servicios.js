@@ -12,6 +12,8 @@ import videoObras  from '../assets/img/video-fin-de-obra-web.mp4';
 import posterObras from '../assets/img/video-fin-de-obra-poster.webp';
 import imgGrafitis from '../assets/img/grafitis.webp';
 import imgVinilos  from '../assets/img/vinilo.webp';
+import imgPremiumCristalera from '../assets/img/cristalera-terraza.webp';
+import imgPremiumTecho from '../assets/img/20260324_122426.webp';
 
 export const servicios = [
   {
@@ -89,7 +91,7 @@ export const servicios = [
     content: `
       <h2>Limpieza de cristales para casas y pisos en Madrid</h2>
       <p>Unos cristales limpios cambian por completo la luz y la sensación de orden en cualquier hogar. En <strong>Royall Clean</strong> llevamos más de 13 años limpiando ventanas, balcones y terrazas en viviendas particulares de Madrid capital y de toda la Comunidad de Madrid, dejando un acabado profesional que es muy difícil de conseguir con la mopa y el limpiacristales de la cocina.</p>
-      <p>Trabajamos tanto en pisos de comunidad como en chalets y casas unifamiliares, adaptando el servicio al tipo de vivienda, a la altura de las ventanas y a las necesidades concretas de cada cliente.</p>
+      <p>Trabajamos tanto en pisos de comunidad como en chalets y casas unifamiliares, adaptando el servicio al tipo de vivienda, a la altura de las ventanas y a las necesidades concretas de cada cliente. Para chalets y áticos con grandes cristaleras, consulta nuestra <a href="/limpieza-cristales-viviendas-premium">limpieza de cristales en viviendas premium</a>.</p>
 
       <h2>Qué incluye el servicio</h2>
       <ul>
@@ -138,6 +140,76 @@ export const servicios = [
       {
         q: '¿Cuánto cuesta limpiar los cristales de un piso?',
         a: 'El precio depende del número de ventanas, si tienen mosquitera o persiana, y la altura del inmueble. Te damos un presupuesto cerrado y gratuito en menos de 24 horas, sin compromiso.',
+      },
+    ],
+  },
+  {
+    slug: 'limpieza-cristales-viviendas-premium',
+    breadcrumbLabel: 'Viviendas premium',
+    title: 'Limpieza de cristales en chalets y viviendas de lujo en Madrid',
+    excerpt: 'Ventanales de suelo a techo, salones de doble altura, barandillas y techos de cristal de chalets, áticos y viviendas premium, con el cuidado y la discreción que merece tu casa.',
+    metaTitle: 'Limpieza de Cristales en Chalets y Viviendas de Lujo',
+    metaDescription: 'Limpieza de cristales en chalets, áticos y viviendas de lujo en Pozuelo, La Moraleja, Las Rozas y Majadahonda: ventanales, barandillas y techos de cristal.',
+    keywords: 'limpieza cristales chalets madrid, limpieza cristales viviendas de lujo, limpieza ventanales chalet, limpieza cristales la moraleja, limpieza cristales somosaguas, limpieza cristales aticos madrid, limpieza barandillas cristal, limpieza cristales casas premium',
+    icon: ['fas', 'gem'],
+    image: imgHogares,
+    galeria: [
+      { tipo: 'img', src: imgPremiumCristalera, pie: 'Cristalera de terraza' },
+      { tipo: 'img', src: imgPremiumTecho, pie: 'Techo de cristal de terraza en Las Rozas' },
+    ],
+    color: '#b45309',
+    colorPale: '#fffbeb',
+    tag: 'Viviendas premium',
+    content: `
+      <h2>Una casa con mucho cristal merece un cuidado a su altura</h2>
+      <p>En un chalet o un ático de alto nivel, el cristal es parte del diseño: ventanales de suelo a techo, salones de doble altura, barandillas de vidrio, techos de cristal y cerramientos que abren la casa al jardín. Cualquier marca de lluvia, huella o resto de cal se nota mucho más. En <strong>Royall Clean</strong> limpiamos los cristales de viviendas premium de Madrid por dentro y por fuera, con el cuidado y la discreción que merece tu casa.</p>
+
+      <h2>Qué limpiamos</h2>
+      <ul>
+        <li><strong>Ventanales de suelo a techo</strong> y puertas correderas al jardín o a la terraza, con marcos, guías y juntas.</li>
+        <li><strong>Fachadas y salones de doble altura</strong>: con pértiga hasta 4 plantas y con agua pura Unger HydroPower hasta 10 metros, desde el suelo y sin andamios. Consulta la <a href="/agua-pura-altura">limpieza en altura</a>.</li>
+        <li><strong>Barandillas de cristal</strong> de escaleras, terrazas y piscinas.</li>
+        <li><strong>Techos de cristal, pérgolas, porches, lucernarios y claraboyas</strong>.</li>
+        <li><strong>Cerramientos de piscina, jardines de invierno y áticos acristalados</strong>.</li>
+        <li><strong>Mamparas y espejos grandes</strong> de baños y vestidores.</li>
+        <li><strong>Placas solares del tejado</strong>: consulta nuestra <a href="/limpieza-placas-solares">limpieza de placas solares</a>.</li>
+      </ul>
+
+      <h2>Discreción y cuidado en cada visita</h2>
+      <p>Trabajamos con cuidado de suelos, alfombras y mobiliario, y dejamos todo recogido al terminar. Si no vas a estar en casa, coordinamos la visita con el personal de servicio, el conserje o la persona que nos indiques. Trabajamos con seguro de responsabilidad civil y emitimos factura en cada servicio.</p>
+
+      <h2>Mantenimiento periódico</h2>
+      <p>Para que la casa esté siempre impecable, lo más cómodo es fijar un calendario: cada 15 días, cada mes o más espaciado, según la casa, el jardín y la época del año. Acordamos contigo el día y la hora de cada visita y no tienes que estar pendiente.</p>
+
+      <h2>Zonas donde trabajamos</h2>
+      <p>Limpiamos chalets y viviendas premium en <a href="/limpieza-cristales-pozuelo-de-alarcon">Pozuelo de Alarcón</a> (Somosaguas, La Finca, Montealina), Aravaca, La Moraleja y El Soto, <a href="/limpieza-cristales-las-rozas">Las Rozas</a>, <a href="/limpieza-cristales-majadahonda">Majadahonda</a>, Boadilla del Monte, Villaviciosa de Odón y Torrelodones, y en Madrid capital en El Viso, Puerta de Hierro, Mirasierra, Conde de Orgaz y el <a href="/limpieza-cristales-barrio-salamanca">barrio de Salamanca</a>.</p>
+
+      <h2>Preguntas frecuentes sobre limpieza de cristales en chalets</h2>
+      <h3>¿Tengo que estar en casa durante la limpieza?</h3>
+      <p>No es necesario: si no vas a estar, coordinamos la visita con el personal de servicio, el conserje o la persona que nos indiques.</p>
+      <h3>¿Llegáis a los ventanales de doble altura sin andamio?</h3>
+      <p>Sí: con pértiga telescópica hasta 4 plantas, y con agua pura Unger HydroPower hasta 10 metros, siempre desde el suelo. El cristal se seca sin dejar marcas.</p>
+      <h3>¿Limpiáis barandillas y techos de cristal?</h3>
+      <p>Sí: barandillas de escaleras, terrazas y piscinas, techos de cristal de porches y pérgolas, lucernarios y claraboyas.</p>
+      <h3>¿Cada cuánto conviene limpiar los cristales de un chalet?</h3>
+      <p>Lo más habitual es cada 15 días o una vez al mes para mantenerlos siempre impecables, o más espaciado si la casa está protegida del polvo y la lluvia. Lo ajustamos a cada casa.</p>
+    `,
+    faqs: [
+      {
+        q: '¿Tengo que estar en casa durante la limpieza?',
+        a: 'No es necesario: si no vas a estar, coordinamos la visita con el personal de servicio, el conserje o la persona que nos indiques.',
+      },
+      {
+        q: '¿Llegáis a los ventanales de doble altura sin andamio?',
+        a: 'Sí: con pértiga telescópica hasta 4 plantas, y con agua pura Unger HydroPower hasta 10 metros, siempre desde el suelo. El cristal se seca sin dejar marcas.',
+      },
+      {
+        q: '¿Limpiáis barandillas y techos de cristal?',
+        a: 'Sí: barandillas de escaleras, terrazas y piscinas, techos de cristal de porches y pérgolas, lucernarios y claraboyas.',
+      },
+      {
+        q: '¿Cada cuánto conviene limpiar los cristales de un chalet?',
+        a: 'Lo más habitual es cada 15 días o una vez al mes para mantenerlos siempre impecables, o más espaciado si la casa está protegida del polvo y la lluvia. Lo ajustamos a cada casa.',
       },
     ],
   },

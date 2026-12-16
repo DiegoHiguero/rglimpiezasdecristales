@@ -54,6 +54,7 @@ import HomeGaleria from '../components/home/HomeGaleria.vue';
 
 const tipos = [
   { to: '/limpieza-cristales-hogares', icono: ['fas', 'house'], titulo: 'Viviendas', texto: 'Pisos y chalets, por dentro y por fuera' },
+  { to: '/limpieza-cristales-viviendas-premium', icono: ['fas', 'gem'], titulo: 'Viviendas premium', texto: 'Ventanales, doble altura y barandillas' },
   { to: '/limpieza-cristales-comunidades', icono: ['fas', 'building-columns'], titulo: 'Comunidades', texto: 'Portales y cristaleras de zonas comunes' },
   { to: '/limpieza-cristales-locales-comerciales', icono: ['fas', 'store'], titulo: 'Locales comerciales', texto: 'Escaparates sin cerrar el negocio' },
   { to: '/limpieza-cristales-oficinas', icono: ['fas', 'building'], titulo: 'Oficinas', texto: 'Cristaleras, mamparas y fachadas' },

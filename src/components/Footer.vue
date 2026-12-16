@@ -19,6 +19,7 @@
             <li><router-link to="/#servicios">Limpieza de cristales</router-link></li>
             <li><router-link to="/agua-pura-altura">Limpieza en altura</router-link></li>
             <li><router-link to="/limpieza-cristales-hogares">Limpieza para hogares</router-link></li>
+            <li><router-link to="/limpieza-cristales-viviendas-premium">Chalets y viviendas premium</router-link></li>
             <li><router-link to="/limpieza-cristales-comunidades">Limpieza para comunidades</router-link></li>
             <li><router-link to="/limpieza-cristales-locales-comerciales">Limpieza de locales</router-link></li>
             <li><router-link to="/limpieza-cristales-oficinas">Limpieza de oficinas</router-link></li>

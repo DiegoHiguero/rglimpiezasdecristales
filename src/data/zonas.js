@@ -71,6 +71,8 @@ export const zonas = [
       <h2>Chalets con grandes ventanales</h2>
       <p>En los chalets de Pozuelo son habituales los ventanales de suelo a techo, las fachadas de doble altura, los porches y los cerramientos de terraza. Con nuestro sistema de <a href="/agua-pura-altura">agua pura Unger HydroPower</a> llegamos hasta 10 metros de altura desde el suelo, sin andamios, y el cristal se seca sin dejar marcas. Limpiamos por dentro y por fuera, con marcos, juntas y barandillas.</p>
 
+      <p>Más detalles en nuestra página de <a href="/limpieza-cristales-viviendas-premium">limpieza de cristales en chalets y viviendas de lujo</a>.</p>
+
       <h2>Cerramientos, pérgolas y claraboyas</h2>
       <p>Los techos de cristal de pérgolas, porches y claraboyas acumulan hojas, polvo y manchas de lluvia que con el tiempo se incrustan. Los limpiamos con cuidado de no dañar perfiles ni juntas, y dejamos el cristal transparente de nuevo.</p>
 
@@ -110,6 +112,8 @@ export const zonas = [
 
       <h2>Chalets y viviendas de urbanización</h2>
       <p>Los chalets de Las Rozas suelen tener grandes ventanales, puertas correderas al jardín, porches y, en muchos casos, fachadas de doble altura. Limpiamos por dentro y por fuera, con marcos, juntas y barandillas, y para las zonas altas usamos nuestro sistema de <a href="/agua-pura-altura">agua pura Unger HydroPower</a>, que llega hasta 10 metros desde el suelo sin andamios y deja el cristal sin marcas.</p>
+
+      <p>Más detalles en nuestra página de <a href="/limpieza-cristales-viviendas-premium">limpieza de cristales en chalets y viviendas de lujo</a>.</p>
 
       <h2>Comunidades con zonas comunes</h2>
       <p>En las comunidades de vecinos limpiamos portales, cristaleras de escaleras y cerramientos de zonas comunes, con un calendario de mantenimiento y factura a nombre de la <a href="/limpieza-cristales-comunidades">comunidad de propietarios</a> para el administrador.</p>
@@ -435,7 +439,7 @@ export const zonas = [
 
       <h2>Servicios más pedidos en Majadahonda</h2>
       <ul>
-        <li><a href="/limpieza-cristales-hogares">Chalets</a>: ventanales, claraboyas y barandillas de cristal.</li>
+        <li><a href="/limpieza-cristales-viviendas-premium">Chalets</a>: ventanales, claraboyas y barandillas de cristal.</li>
         <li><a href="/agua-pura-altura">Cristales en altura</a>: salones de doble altura sin andamios.</li>
         <li><a href="/limpieza-cristales-comunidades">Urbanizaciones</a>: zonas comunes y piscinas.</li>
         <li><a href="/limpieza-placas-solares">Placas solares</a>: paneles en tejados de chalets.</li>
@@ -486,6 +490,7 @@ export const zonas = [
         <li><a href="/limpieza-cristales-locales-comerciales">Locales comerciales</a>: escaparates sin cerrar el negocio.</li>
         <li><a href="/limpieza-cristales-oficinas">Oficinas y despachos</a>: ventanas y mamparas.</li>
         <li><a href="/limpieza-cristales-comunidades">Comunidades de vecinos</a>: portales y patios.</li>
+        <li><a href="/limpieza-cristales-viviendas-premium">Áticos y viviendas premium</a>: ventanales, terrazas y barandillas de cristal.</li>
         <li><a href="/retirada-de-vinilos">Retirada de vinilos</a>: cambio de escaparate en rebajas o temporada.</li>
       </ul>
 

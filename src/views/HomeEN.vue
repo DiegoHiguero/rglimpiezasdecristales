@@ -9,22 +9,26 @@
              el vídeo en el móvil a la derecha, a toda la altura del bloque -->
         <div class="hero-panel w-100">
           <h1 class="hero-title">
-            <span class="prof">Window and glass <br class="br-movil">cleaning in Madrid</span>
+            <span class="hero-eyebrow">Window cleaning in Madrid</span>
+            <span class="prof">So clean they <br class="br-movil">look invisible</span>
           </h1>
-          <p class="textAnimation hero-sub">Windows · shop fronts · offices · communities · height · pressure washing</p>
+          <p class="textAnimation hero-sub">Offices, industrial units, shops and communities. High windows too, no scaffolding.</p>
 
           <p class="hero-proof">
             <span class="hero-proof-item"><span class="hero-proof-stars">★★★★★</span><strong>5.0</strong> on Google</span> <span class="hero-proof-sep">·</span> <span class="hero-proof-item">Free quote within 24 h</span>
           </p>
 
-          <div class="hero-ctas">
+          <div class="hero-ctas" ref="heroCtasRef">
             <a href="tel:+34625950506" class="btn btn-light fw-bold px-4">
               <font-awesome-icon :icon="['fas', 'phone']" class="me-2" />625 950 506
- e           </a>
+            </a>
             <a href="https://wa.me/34625950506?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20window%20cleaning" target="_blank" rel="noopener noreferrer" class="btn hero-wa fw-bold px-4">
               <font-awesome-icon :icon="['fab', 'whatsapp']" class="me-2" />WhatsApp
             </a>
           </div>
+
+
+          <HomeIncluye class="hero-incluye" lang="en" />
 
           <div class="phone-mockup" aria-hidden="true">
             <!-- Dos vídeos superpuestos que se turnan: mientras uno se ve, el otro
@@ -42,6 +46,7 @@
             ></video>
             <img src="../assets/img/phone-mockup-azul.webp" alt="" class="phone-mockup-frame" />
           </div>
+
         </div>
       </div>
 
@@ -138,7 +143,9 @@
     <!-- Order matches the nav menu (About · Services · Work · Pricing) so
          clicking through the nav always scrolls down, never jumps back up. -->
     <HomeServiciosEN />
+    <HomeComoTrabajo lang="en" />
     <HomeGaleriaEN />
+    <HomeEmpresas lang="en" />
     <HomeSobreMiEN />
     <HomeTestimoniosEN />
     <HomePreciosEN :card-buttons="false" />
@@ -148,7 +155,7 @@
     <HomeCtaFinal lang="en" />
 
     <!-- Floating WhatsApp -->
-    <div class="wa-widget" ref="waWidgetRef">
+    <div class="wa-widget" :class="{ 'wa-widget--oculto': heroCtasVisibles && !isWaOpen }" ref="waWidgetRef">
       <transition name="wa-pop">
         <div class="wa-menu" v-if="isWaOpen">
           <span class="wa-menu-title">How can we help?</span>
@@ -194,6 +201,9 @@ import HomeZonasEN      from '../components/home/HomeZonasEN.vue';
 import HomeBlogEN       from '../components/home/HomeBlogEN.vue';
 import HomeFaqEN        from '../components/home/HomeFaqEN.vue';
 import HomeCtaFinal   from '../components/home/HomeCtaFinal.vue';
+import HomeComoTrabajo from '../components/home/HomeComoTrabajo.vue';
+import HomeEmpresas   from '../components/home/HomeEmpresas.vue';
+import HomeIncluye    from '../components/home/HomeIncluye.vue';
 import heroVideoA from '../assets/img/videoplayback.mp4';
 import heroVideoB from '../assets/img/VID-20251022-WA0013.mp4';
 import heroVideoC from '../assets/img/video-padel-web.mp4';
@@ -247,6 +257,11 @@ const userStore = useUserStore();
 
 const isWaOpen    = ref(false);
 const waWidgetRef = ref(null);
+// El botón flotante se oculta mientras se ven los botones del hero (en el móvil
+// quedaba encima del botón de WhatsApp) y aparece al bajar
+const heroCtasRef = ref(null);
+const heroCtasVisibles = ref(true);
+let heroCtasObserver;
 const showWaHint  = ref(false);
 const waPulse     = ref(false);
 let waHintShowTimeout, waHintHideTimeout, waPulseTimeout;
@@ -274,6 +289,10 @@ const handleWaOutsideClick = (e) => {
 
 onMounted(() => {
   document.addEventListener('click', handleWaOutsideClick);
+  if (heroCtasRef.value) {
+    heroCtasObserver = new IntersectionObserver(([e]) => { heroCtasVisibles.value = e.isIntersecting; });
+    heroCtasObserver.observe(heroCtasRef.value);
+  }
 
   if (!sessionStorage.getItem('rc-wa-hint-shown')) {
     waPulse.value = true;
@@ -287,6 +306,7 @@ onMounted(() => {
 
 onUnmounted(() => {
   document.removeEventListener('click', handleWaOutsideClick);
+  heroCtasObserver?.disconnect();
   clearTimeout(waHintShowTimeout);
   clearTimeout(waHintHideTimeout);
   clearTimeout(waPulseTimeout);
@@ -358,7 +378,19 @@ function getCookie(cname: string): string {
 .hero-stats { padding: 0 calc(var(--bs-gutter-x, 1.5rem) * .5) 18px; }
 .hero-stats :deep(.section3) { margin: 0; }
 /* Sin sombra: el panel oscuro ya da el contraste (sobre la foto sí hacía falta) */
-.prof { color: #fff; }
+.prof { color: #fff; display: block; }
+.hero-eyebrow {
+  display: block;
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.3;
+  white-space: normal;
+  color: #93c5fd;
+  margin-bottom: 10px;
+}
 .hero-proof {
   color: rgba(255,255,255,0.9);
   font-family: 'Raleway', sans-serif;
@@ -379,8 +411,9 @@ function getCookie(cname: string): string {
     "sub   phone"
     "proof phone"
     "ctas  phone"
-    ".     phone";
-  grid-template-rows: 1fr auto auto auto auto 1fr;
+    ".     phone"
+    "incl  incl";
+  grid-template-rows: 1fr auto auto auto auto 1fr auto;
   column-gap: 40px;
   align-items: start;
   /* Estirado a la altura del formulario; el contenido, centrado en vertical */
@@ -405,6 +438,7 @@ function getCookie(cname: string): string {
 .hero-panel .hero-ctas  { grid-area: ctas; margin-top: 22px; flex-wrap: nowrap; gap: 10px; }
 /* Botones uno al lado del otro y del mismo ancho */
 .hero-panel .hero-ctas .btn { flex: 1; max-width: 230px; display: inline-flex; align-items: center; justify-content: center; padding-top: 11px; padding-bottom: 11px; }
+.hero-panel .hero-incluye { grid-area: incl; }
 .hero-panel .phone-mockup { grid-area: phone; width: 215px; margin: 0; align-self: center; }
 .phone-mockup {
   position: relative;
@@ -631,6 +665,7 @@ function getCookie(cname: string): string {
   box-shadow: 0 10px 30px rgba(30,64,175,0.08);
 }
 :root:not([data-theme="dark"]) .prof { color: #1e293b; }
+:root:not([data-theme="dark"]) .hero-eyebrow { color: #2563eb; }
 :root:not([data-theme="dark"]) .hero-panel .textAnimation {
   background: linear-gradient(90deg, #2563eb 0%, #3b82f6 50%, #2563eb 100%);
   background-clip: text;
@@ -684,7 +719,9 @@ function getCookie(cname: string): string {
   position: fixed; bottom: 28px; right: 28px;
   z-index: 999;
   display: flex; flex-direction: column; align-items: flex-end; gap: 14px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
 }
+.wa-widget--oculto { opacity: 0; transform: translateY(16px); pointer-events: none; }
 .whatsapp-float {
   position: relative;
   width: 56px; height: 56px; background: #25D366; color: var(--white);
@@ -793,8 +830,9 @@ function getCookie(cname: string): string {
       "sub   phone"
       "proof phone"
       "ctas  phone"
-      ".     phone";
-    grid-template-rows: auto 1fr auto auto auto 1fr;
+      ".     phone"
+    "incl  incl";
+    grid-template-rows: auto 1fr auto auto auto 1fr auto;
     column-gap: 16px;
     padding: 20px 16px;
   }
@@ -820,8 +858,9 @@ function getCookie(cname: string): string {
       "sub   phone"
       "proof phone"
       "ctas  phone"
-      ".     phone";
-    grid-template-rows: 1fr auto auto auto auto 1fr;
+      ".     phone"
+    "incl  incl";
+    grid-template-rows: 1fr auto auto auto auto 1fr auto;
     column-gap: 28px;
     padding: 28px;
   }
@@ -831,6 +870,36 @@ function getCookie(cname: string): string {
   .hero-panel .phone-mockup { width: clamp(150px, 26vw, 190px); }
   .hero-panel .hero-ctas { flex-direction: row; margin-top: 18px; }
   .hero-panel .hero-ctas .btn { flex: 1; width: auto; max-width: 230px; }
+}
+/* Móvil: el vídeo pasa a ser el protagonista, grande y centrado bajo el título,
+   con el texto y los botones debajo; el bloque llena la primera pantalla */
+@media (max-width: 575.98px) {
+  .hero-panel {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "title"
+      "phone"
+      "sub"
+      "proof"
+      "ctas"
+      "incl";
+    grid-template-rows: auto auto auto auto auto auto;
+    justify-items: center;
+    text-align: center;
+    padding: 20px 16px 22px;
+  }
+  .hero-panel .hero-title { margin-bottom: 16px; }
+  /* Tan grande como quepa sin que los botones salgan de la primera pantalla */
+  .hero-panel .phone-mockup { width: clamp(130px, min(52vw, calc((100svh - 430px) * 0.503)), 210px); margin: 0 auto 16px; }
+  .hero-panel .hero-sub { font-size: 0.9rem; }
+  .hero-panel .hero-proof { margin: 10px 0 0; }
+  .hero-panel .hero-ctas { flex-direction: row; width: 100%; margin-top: 16px; }
+  .hero-panel .hero-ctas .btn { flex: 1; width: auto; }
+}
+/* Columnas apiladas: las cifras van justo debajo del vídeo y el formulario después */
+@media (max-width: 991.98px) {
+  .principal > .hero-stats { order: 1; }
+  .principal > .col-lg-4 { order: 2; padding-top: 12px !important; }
 }
 @media (max-width: 480px) {
   .ff-row { grid-template-columns: 1fr; }

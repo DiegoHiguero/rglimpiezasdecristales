@@ -19,6 +19,7 @@
             <li><router-link to="/en#services">Window Cleaning</router-link></li>
             <li><router-link to="/agua-pura-altura">Cleaning at height</router-link></li>
             <li><router-link to="/limpieza-cristales-hogares">Home cleaning</router-link></li>
+            <li><router-link to="/limpieza-cristales-viviendas-premium">Luxury homes and villas</router-link></li>
             <li><router-link to="/limpieza-cristales-comunidades">Community cleaning</router-link></li>
             <li><router-link to="/limpieza-cristales-locales-comerciales">Shop cleaning</router-link></li>
             <li><router-link to="/limpieza-cristales-oficinas">Office window cleaning</router-link></li>

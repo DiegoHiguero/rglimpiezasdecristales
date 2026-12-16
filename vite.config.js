@@ -92,6 +92,20 @@ const serviceRoutes = [
     ],
   },
   {
+    slug: 'limpieza-cristales-viviendas-premium',
+    name: 'Limpieza de cristales en chalets y viviendas de lujo en Madrid',
+    title: 'Limpieza de Cristales en Chalets y Viviendas de Lujo',
+    description: 'Limpieza de cristales en chalets, áticos y viviendas de lujo en Pozuelo, La Moraleja, Las Rozas y Majadahonda: ventanales, barandillas y techos de cristal.',
+    keywords: 'limpieza cristales chalets madrid, limpieza cristales viviendas de lujo, limpieza ventanales chalet, limpieza cristales la moraleja, limpieza cristales somosaguas, limpieza cristales aticos madrid, limpieza barandillas cristal, limpieza cristales casas premium',
+    breadcrumbLabel: 'Viviendas premium',
+    faqs: [
+      { q: '¿Tengo que estar en casa durante la limpieza?', a: 'No es necesario: si no vas a estar, coordinamos la visita con el personal de servicio, el conserje o la persona que nos indiques.' },
+      { q: '¿Llegáis a los ventanales de doble altura sin andamio?', a: 'Sí: con pértiga telescópica hasta 4 plantas, y con agua pura Unger HydroPower hasta 10 metros, siempre desde el suelo. El cristal se seca sin dejar marcas.' },
+      { q: '¿Limpiáis barandillas y techos de cristal?', a: 'Sí: barandillas de escaleras, terrazas y piscinas, techos de cristal de porches y pérgolas, lucernarios y claraboyas.' },
+      { q: '¿Cada cuánto conviene limpiar los cristales de un chalet?', a: 'Lo más habitual es cada 15 días o una vez al mes para mantenerlos siempre impecables, o más espaciado si la casa está protegida del polvo y la lluvia. Lo ajustamos a cada casa.' },
+    ],
+  },
+  {
     slug: 'limpieza-cristales-comunidades',
     name: 'Limpieza de cristales para comunidades de vecinos en Madrid',
     title: 'Limpieza de Cristales para Comunidades de Vecinos en Madrid',

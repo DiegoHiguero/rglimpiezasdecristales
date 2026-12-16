@@ -8,6 +8,15 @@
         <img class="logo logo--oscuro" src="../assets/img/ROYAL_CLEAN_2025_BLANCO.png" alt="" aria-hidden="true" />
       </router-link>
 
+      <!-- Solo en móvil: idioma y modo oscuro a mano, al lado de la hamburguesa -->
+      <div class="nav-movil">
+        <button class="icon-btn theme-toggle nav-movil-btn" @click="toggleTheme"
+          :title="isDark ? 'Modo claro' : 'Modo oscuro'" :aria-label="isDark ? 'Modo claro' : 'Modo oscuro'">
+          <font-awesome-icon :icon="['fas', isDark ? 'sun' : 'moon']" />
+        </button>
+        <router-link to="/en" class="icon-btn nav-movil-btn" title="English">EN</router-link>
+      </div>
+
       <button class="toggler" :class="{ open: menuOpen }" type="button"
         data-bs-toggle="collapse" data-bs-target="#navMenu"
         aria-controls="navMenu" :aria-expanded="menuOpen" aria-label="Abrir menú"
@@ -21,14 +30,14 @@
         <ul class="navbar-nav mx-auto">
           <li class="nav-item"><a class="nl" href="#" @click.prevent="scrollToSection('servicios')">Servicios</a></li>
           <li class="nav-item"><a class="nl" href="#" @click.prevent="scrollToSection('trabajos-realizados')">Trabajos realizados</a></li>
-          <li class="nav-item"><a class="nl" href="#" @click.prevent="scrollToSection('precios')">Precios</a></li>
           <li class="nav-item"><a class="nl" href="#" @click.prevent="scrollToSection('texto-principal')">Sobre mí</a></li>
+          <li class="nav-item"><a class="nl" href="#" @click.prevent="scrollToSection('precios')">Precios</a></li>
           <li class="nav-item"><router-link class="nl" to="/blog" @click="closeNavbar">Blog</router-link></li>
           <li class="nav-item"><router-link class="nl" to="/contacto" @click="closeNavbar">Contacto</router-link></li>
         </ul>
 
         <div class="nav-right">
-          <button class="icon-btn theme-toggle" @click="toggleTheme" :title="isDark ? 'Modo claro' : 'Modo oscuro'">
+          <button class="icon-btn theme-toggle solo-escritorio" @click="toggleTheme" :title="isDark ? 'Modo claro' : 'Modo oscuro'">
             <font-awesome-icon :icon="['fas', isDark ? 'sun' : 'moon']" />
           </button>
 
@@ -54,7 +63,7 @@
 
           <span class="nav-divider"></span>
 
-          <router-link to="/en" class="icon-btn" title="English" @click="closeNavbar">
+          <router-link to="/en" class="icon-btn solo-escritorio" title="English" @click="closeNavbar">
             EN
           </router-link>
 
@@ -358,6 +367,15 @@ ul.navbar-nav {
 
 .theme-toggle { color: rgba(255,255,255,0.65); font-size: 0.9rem; }
 .theme-toggle:hover { color: #fbbf24; background: rgba(251,191,36,0.1); }
+/* Idioma y tema: en móvil van en la barra, en ordenador dentro del menú */
+.nav-movil { display: none; }
+@media (max-width: 991.98px) {
+  .nav-movil { display: flex; align-items: center; gap: 2px; margin-left: auto; }
+  .nav-movil-btn { width: 40px; height: 40px; font-size: 1rem; font-weight: 700; }
+  .nav-movil + .toggler { margin-left: 0; }
+  .nav-inner { gap: 6px; }
+  .solo-escritorio { display: none; }
+}
 
 
 

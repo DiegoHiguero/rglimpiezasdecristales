@@ -109,6 +109,7 @@ import {
     faMapLocationDot,
     faWarehouse,
     faHouseMedical,
+    faGem,
 } from "@fortawesome/free-solid-svg-icons"
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
 
@@ -129,7 +130,7 @@ library.add(
     faComments, faComment, faBroom, faHandHoldingDollar,
     faChevronDown, faChevronUp, faChevronLeft, faChevronRight,
     faSolarPanel, faCalendarDays, faBell, faPlus,
-    faHouse, faBuilding, faBuildingColumns, faStore, faShop, faWarehouse, faHouseMedical,
+    faHouse, faBuilding, faBuildingColumns, faStore, faShop, faWarehouse, faHouseMedical, faGem,
     faTag, faPaperPlane, faLock,
     faCirclePlay, faPlay,
     faStar, faHeart, faDroplet, faShieldHalved, faBolt,
