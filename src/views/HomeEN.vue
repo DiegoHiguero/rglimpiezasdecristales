@@ -895,8 +895,8 @@ function getCookie(cname: string): string {
   }
   .hero-panel .hero-title { margin-bottom: 16px; }
   /* Tan grande como quepa sin que los botones salgan de la primera pantalla */
-  .hero-panel .phone-mockup { width: clamp(130px, min(52vw, calc((100svh - 430px) * 0.503)), 210px); margin: 0 auto 16px; }
-  .hero-panel .hero-sub { font-size: 0.9rem; }
+  .hero-panel .phone-mockup { width: clamp(130px, min(52vw, calc((100svh - 430px) * 0.503)), 210px); margin: 0 auto 16px; justify-self: center; }
+  .hero-panel .hero-sub { font-size: 0.9rem; text-align: justify; text-align-last: center; hyphens: auto; }
   .hero-panel .hero-proof { margin: 10px 0 0; }
   .hero-panel .hero-ctas { flex-direction: row; width: 100%; margin-top: 16px; }
   .hero-panel .hero-ctas .btn { flex: 1; width: auto; }
