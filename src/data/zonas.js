@@ -32,7 +32,8 @@ export const zonas = [
       <ul>
         <li><a href="/limpieza-cristales-hogares">Limpieza de cristales para hogares</a>: pisos y chalets, por dentro y por fuera.</li>
         <li><a href="/limpieza-cristales-comunidades">Comunidades de vecinos</a>: portales, escaleras y cristaleras comunes.</li>
-        <li><a href="/limpieza-cristales-oficinas">Oficinas y naves</a>: cristaleras, mamparas y lucernarios.</li>
+        <li><a href="/limpieza-cristales-oficinas">Oficinas</a> y <a href="/limpieza-cristales-naves-industriales">naves industriales</a>: cristaleras, mamparas y lucernarios.</li>
+        <li><a href="/limpieza-cristales-residencias">Residencias y centros de día</a>: ventanas, galerías y comedores.</li>
         <li><a href="/limpieza-cristales-locales-comerciales">Locales comerciales</a>: escaparates sin cerrar el negocio.</li>
       </ul>
 
@@ -240,7 +241,8 @@ export const zonas = [
       <ul>
         <li><a href="/limpieza-cristales-comunidades">Comunidades de vecinos</a>: portales, escaleras y patios.</li>
         <li><a href="/limpieza-cristales-hogares">Pisos y adosados</a>: ventanas y terrazas acristaladas, por dentro y por fuera.</li>
-        <li><a href="/limpieza-cristales-oficinas">Oficinas y naves</a>: fachadas acristaladas y mamparas.</li>
+        <li><a href="/limpieza-cristales-oficinas">Oficinas</a> y <a href="/limpieza-cristales-naves-industriales">naves industriales</a>: fachadas acristaladas y mamparas.</li>
+        <li><a href="/limpieza-cristales-residencias">Residencias y centros de día</a>: ventanas, galerías y comedores.</li>
         <li><a href="/limpieza-cristales-locales-comerciales">Locales comerciales</a>: escaparates sin cerrar el negocio.</li>
       </ul>
 
@@ -289,7 +291,8 @@ export const zonas = [
         <li><a href="/limpieza-cristales-comunidades">Comunidades de vecinos</a>: portales, escaleras y cristaleras comunes.</li>
         <li><a href="/limpieza-cristales-hogares">Pisos</a>: ventanas, balcones y cerramientos.</li>
         <li><a href="/limpieza-cristales-locales-comerciales">Locales comerciales</a>: escaparates y rótulos.</li>
-        <li><a href="/limpieza-cristales-oficinas">Oficinas y naves</a>: fachadas acristaladas y mamparas.</li>
+        <li><a href="/limpieza-cristales-oficinas">Oficinas</a> y <a href="/limpieza-cristales-naves-industriales">naves industriales</a>: fachadas acristaladas y mamparas.</li>
+        <li><a href="/limpieza-cristales-residencias">Residencias y centros de día</a>: ventanas, galerías y comedores.</li>
       </ul>
 
       <h2>Preguntas frecuentes sobre limpieza de cristales en Alcorcón</h2>
@@ -337,7 +340,8 @@ export const zonas = [
         <li><a href="/limpieza-cristales-hogares">Pisos y chalets</a>: ventanas, ventanales y claraboyas.</li>
         <li><a href="/limpieza-cristales-comunidades">Comunidades de vecinos</a>: portales y zonas comunes.</li>
         <li><a href="/agua-pura-altura">Cristales en altura</a>: agua pura hasta 10 m sin andamios.</li>
-        <li><a href="/limpieza-cristales-oficinas">Oficinas y naves</a>: fachadas acristaladas.</li>
+        <li><a href="/limpieza-cristales-oficinas">Oficinas</a> y <a href="/limpieza-cristales-naves-industriales">naves industriales</a>: fachadas acristaladas.</li>
+        <li><a href="/limpieza-cristales-residencias">Residencias y centros de día</a>: ventanas, galerías y comedores.</li>
       </ul>
 
       <h2>Preguntas frecuentes sobre limpieza de cristales en Móstoles</h2>
@@ -382,7 +386,8 @@ export const zonas = [
 
       <h2>Servicios más pedidos en Fuenlabrada</h2>
       <ul>
-        <li><a href="/limpieza-cristales-oficinas">Oficinas y naves</a>: fachadas, escaparates de nave y lucernarios.</li>
+        <li><a href="/limpieza-cristales-oficinas">Oficinas</a> y <a href="/limpieza-cristales-naves-industriales">naves industriales</a>: fachadas, escaparates de nave y lucernarios.</li>
+        <li><a href="/limpieza-cristales-residencias">Residencias y centros de día</a>: ventanas, galerías y comedores.</li>
         <li><a href="/limpieza-cristales-comunidades">Comunidades de vecinos</a>: portales y escaleras.</li>
         <li><a href="/limpieza-cristales-locales-comerciales">Locales comerciales</a>: escaparates sin cerrar.</li>
         <li><a href="/retirada-de-vinilos">Retirada de vinilos</a>: cambio de rotulación en escaparates.</li>

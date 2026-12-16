@@ -114,9 +114,9 @@
             <div class="svc-body">
               <div class="svc-body-head">
                 <span class="svc-icon svc-icon--purple"><font-awesome-icon :icon="['fas', 'building']" /></span>
-                <h3 class="svc-name">Offices and buildings</h3>
+                <h3 class="svc-name">Offices, industrial units and care homes</h3>
               </div>
-              <p class="svc-desc">Large glazed areas in offices, buildings and industrial units, inside and out, on a fixed schedule.</p>
+              <p class="svc-desc">Offices, <router-link to="/limpieza-cristales-naves-industriales">industrial units</router-link> and <router-link to="/limpieza-cristales-residencias">care homes</router-link>, inside and out, on a fixed schedule.</p>
               <ul class="svc-list">
                 <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Large glass walls and partitions</li>
                 <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Schedules adapted to your business</li>

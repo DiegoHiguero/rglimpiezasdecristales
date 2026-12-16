@@ -22,6 +22,8 @@
             <li><router-link to="/limpieza-cristales-comunidades">Limpieza para comunidades</router-link></li>
             <li><router-link to="/limpieza-cristales-locales-comerciales">Limpieza de locales</router-link></li>
             <li><router-link to="/limpieza-cristales-oficinas">Limpieza de oficinas</router-link></li>
+            <li><router-link to="/limpieza-cristales-naves-industriales">Naves industriales</router-link></li>
+            <li><router-link to="/limpieza-cristales-residencias">Residencias y centros de día</router-link></li>
             <li><router-link to="/limpieza-agua-a-presion">Agua a presión</router-link></li>
             <li><router-link to="/precios">Precios</router-link></li>
             <li><router-link to="/trabajos-realizados">Trabajos realizados</router-link></li>

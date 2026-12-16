@@ -6,6 +6,7 @@ import imgPresion  from '../assets/img/presion.webp';
 import imgAguaPura from '../assets/img/20261006-pertiga-fachada.webp';
 import imgPlacas   from '../assets/img/limpieza-panel-thumb.webp';
 import imgObras    from '../assets/img/20260323_184851.webp';
+import imgNaves    from '../assets/img/20261006-fachada-acristalada.webp';
 import imgObrasFregadora from '../assets/img/fin-de-obra-fregadora.webp';
 import videoObras  from '../assets/img/video-fin-de-obra-web.mp4';
 import posterObras from '../assets/img/video-fin-de-obra-poster.webp';
@@ -292,7 +293,7 @@ export const servicios = [
         <li><strong>Mamparas y divisiones de cristal</strong> de salas de reuniones y espacios abiertos.</li>
         <li><strong>Puertas de acceso, vestíbulos y recepciones</strong>, donde más se notan las huellas.</li>
         <li><strong>Fachadas acristaladas</strong>: con pértiga hasta 4 plantas y con agua pura Unger HydroPower hasta 10 metros, sin andamios.</li>
-        <li><strong>Lucernarios, claraboyas y ventanales de naves</strong> industriales y logísticas.</li>
+        <li><strong>Lucernarios, claraboyas y ventanales de naves</strong> industriales y logísticas: consulta la <a href="/limpieza-cristales-naves-industriales">limpieza de naves industriales</a>.</li>
       </ul>
 
       <h2>Horarios que no interrumpen el trabajo</h2>
@@ -305,7 +306,10 @@ export const servicios = [
       <p>Si lo que necesitas es mantener impecable el escaparate de una tienda, un bar o una cafetería, consulta nuestro servicio de <a href="/limpieza-cristales-locales-comerciales">limpieza de cristales para locales comerciales</a>, pensado para negocios con atención al público.</p>
 
       <h2>Zonas que cubrimos</h2>
-      <p>Damos servicio a oficinas y edificios de empresa en Madrid capital y en los principales núcleos empresariales de la Comunidad: Alcobendas, San Sebastián de los Reyes, Tres Cantos, Las Rozas, Pozuelo de Alarcón, Getafe, Leganés, Coslada, Torrejón de Ardoz y el resto de la región.</p>
+      <p>Damos servicio a oficinas y edificios de empresa en Madrid capital y en toda la Comunidad. En el sur trabajamos en <a href="/limpieza-cristales-getafe">Getafe</a>, <a href="/limpieza-cristales-leganes">Leganés</a>, <a href="/limpieza-cristales-fuenlabrada">Fuenlabrada</a>, <a href="/limpieza-cristales-alcorcon">Alcorcón</a>, <a href="/limpieza-cristales-mostoles">Móstoles</a>, Pinto y Parla, y en el norte y el oeste en Alcobendas, San Sebastián de los Reyes, Tres Cantos, Las Rozas y Pozuelo de Alarcón, además de Coslada y Torrejón de Ardoz.</p>
+
+      <h2>¿Tienes una nave o gestionas una residencia?</h2>
+      <p>Para naves en polígonos industriales tenemos un servicio específico de <a href="/limpieza-cristales-naves-industriales">limpieza de cristales en naves industriales</a>, y para residencias de mayores y centros de día, uno de <a href="/limpieza-cristales-residencias">limpieza de cristales en residencias</a>.</p>
 
       <h2>Preguntas frecuentes sobre limpieza de cristales en oficinas</h2>
       <h3>¿Limpiáis también las mamparas y divisiones interiores?</h3>
@@ -327,6 +331,128 @@ export const servicios = [
       {
         q: '¿Podéis limpiar la fachada acristalada de todo el edificio?',
         a: 'Sí. Con pértiga telescópica llegamos hasta 4 plantas sin andamios, y con nuestro sistema de agua pura Unger HydroPower hasta 10 metros de altura, con un acabado sin marcas.',
+      },
+    ],
+  },
+  {
+    slug: 'limpieza-cristales-naves-industriales',
+    breadcrumbLabel: 'Naves industriales',
+    title: 'Limpieza de cristales en naves industriales del sur de Madrid',
+    excerpt: 'Fachadas acristaladas, oficinas de nave, lucernarios y ventanales en los polígonos de Getafe, Leganés, Fuenlabrada, Alcorcón, Móstoles, Pinto y Parla, con contrato de mantenimiento y factura.',
+    metaTitle: 'Limpieza de Cristales en Naves Industriales, Madrid Sur',
+    metaDescription: 'Cristales de naves y oficinas en polígonos de Getafe, Leganés, Fuenlabrada, Alcorcón, Pinto y Parla: fachadas y lucernarios. Factura y presupuesto en 24 h.',
+    keywords: 'limpieza naves industriales madrid sur, limpieza cristales naves industriales, limpieza cristales poligono industrial getafe, limpieza naves leganes, limpieza naves fuenlabrada, limpieza lucernarios naves, limpieza fachada nave industrial',
+    icon: ['fas', 'warehouse'],
+    image: imgNaves,
+    color: '#475569',
+    colorPale: '#f1f5f9',
+    tag: 'Naves industriales',
+    content: `
+      <h2>La nave también es la imagen de tu empresa</h2>
+      <p>En un polígono, la primera impresión de un cliente o un proveedor es la fachada de la nave y la entrada a las oficinas. El polvo de la actividad, el tráfico de camiones y la lluvia ensucian rápido los cristales, y una fachada acristalada con marcas o unos lucernarios opacos dan sensación de abandono y quitan luz al almacén. En <strong>Royall Clean</strong> limpiamos los cristales de naves industriales y logísticas del sur de Madrid, por dentro y por fuera, sin que tengas que parar la actividad.</p>
+
+      <h2>Qué limpiamos en una nave</h2>
+      <ul>
+        <li><strong>Fachadas acristaladas</strong> de la zona de oficinas: con pértiga hasta 4 plantas y con agua pura Unger HydroPower hasta 10 metros, desde el suelo y sin andamios.</li>
+        <li><strong>Oficinas, recepción y despachos</strong>: ventanas, mamparas y puertas de cristal.</li>
+        <li><strong>Lucernarios, claraboyas y ventanales</strong> que dan luz natural al almacén o al taller.</li>
+        <li><strong>Escaparates y exposiciones</strong> de naves con zona de venta o showroom.</li>
+        <li><strong>Placas solares en cubierta</strong>: consulta nuestra <a href="/limpieza-placas-solares">limpieza de placas solares</a>.</li>
+        <li><strong>Naves recién terminadas o reformadas</strong>: consulta nuestra <a href="/limpieza-fin-de-obra">limpieza de fin de obra</a>.</li>
+      </ul>
+
+      <h2>Polígonos del sur de Madrid</h2>
+      <p>Trabajamos en los polígonos industriales y parques empresariales del sur de la Comunidad de Madrid: Los Ángeles, San Marcos y El Lomo en <a href="/limpieza-cristales-getafe">Getafe</a>; Polvoranca y Leganés Tecnológico en <a href="/limpieza-cristales-leganes">Leganés</a>; Cobo Calleja en <a href="/limpieza-cristales-fuenlabrada">Fuenlabrada</a>; Urtinsa en <a href="/limpieza-cristales-alcorcon">Alcorcón</a>; los polígonos de <a href="/limpieza-cristales-mostoles">Móstoles</a>, Pinto, Parla, Valdemoro y Humanes, y el resto de la región.</p>
+
+      <h2>Contrato de mantenimiento y factura para la empresa</h2>
+      <p>Lo más cómodo es fijar un calendario: cada mes, cada dos meses o cada trimestre, según el polvo de la zona y la imagen que quieras dar. Acordamos contigo el día y la hora de cada visita para no interferir con la carga y descarga ni con el trabajo del almacén. Emitimos <strong>factura a nombre de la empresa</strong> en cada servicio, trabajamos con seguro de responsabilidad civil y nos adaptamos a las normas de acceso y seguridad de cada nave.</p>
+
+      <h2>¿Tienes también oficinas en otro edificio?</h2>
+      <p>Si tu empresa tiene oficinas fuera del polígono, consulta nuestra <a href="/limpieza-cristales-oficinas">limpieza de cristales para oficinas y edificios</a>: podemos coordinar todas tus sedes en un mismo calendario.</p>
+
+      <h2>Preguntas frecuentes sobre limpieza de cristales en naves</h2>
+      <h3>¿Trabajáis en los polígonos del sur de Madrid?</h3>
+      <p>Sí: Getafe, Leganés, Fuenlabrada, Alcorcón, Móstoles, Pinto, Parla, Valdemoro y Humanes, además del resto de la Comunidad de Madrid.</p>
+      <h3>¿Hasta qué altura llegáis sin andamio ni plataforma?</h3>
+      <p>Con pértiga telescópica hasta 4 plantas, y con agua pura Unger HydroPower hasta 10 metros, siempre trabajando desde el suelo. Para alturas mayores estudiamos cada caso.</p>
+      <h3>¿Cada cuánto conviene limpiar los cristales de una nave?</h3>
+      <p>Para la mayoría de naves recomendamos una limpieza cada mes o cada dos meses de la entrada y las oficinas, y cada trimestre de la fachada y los lucernarios. Lo ajustamos al polvo de la actividad y de la zona.</p>
+      <h3>¿Hacéis contrato y factura a nombre de la empresa?</h3>
+      <p>Sí: fijamos un calendario de visitas y emitimos factura a nombre de la empresa en cada servicio.</p>
+    `,
+    faqs: [
+      {
+        q: '¿Trabajáis en los polígonos del sur de Madrid?',
+        a: 'Sí: Getafe, Leganés, Fuenlabrada, Alcorcón, Móstoles, Pinto, Parla, Valdemoro y Humanes, además del resto de la Comunidad de Madrid.',
+      },
+      {
+        q: '¿Hasta qué altura llegáis sin andamio ni plataforma?',
+        a: 'Con pértiga telescópica hasta 4 plantas, y con agua pura Unger HydroPower hasta 10 metros, siempre trabajando desde el suelo. Para alturas mayores estudiamos cada caso.',
+      },
+      {
+        q: '¿Cada cuánto conviene limpiar los cristales de una nave?',
+        a: 'Para la mayoría de naves recomendamos una limpieza cada mes o cada dos meses de la entrada y las oficinas, y cada trimestre de la fachada y los lucernarios. Lo ajustamos al polvo de la actividad y de la zona.',
+      },
+      {
+        q: '¿Hacéis contrato y factura a nombre de la empresa?',
+        a: 'Sí: fijamos un calendario de visitas y emitimos factura a nombre de la empresa en cada servicio.',
+      },
+    ],
+  },
+  {
+    slug: 'limpieza-cristales-residencias',
+    breadcrumbLabel: 'Residencias y centros de día',
+    title: 'Limpieza de cristales en residencias de mayores y centros de día',
+    excerpt: 'Ventanas de habitaciones, salas comunes, comedores y galerías acristaladas de residencias y centros de día en Madrid, sin alterar la rutina de los residentes.',
+    metaTitle: 'Limpieza de Cristales en Residencias y Centros de Día',
+    metaDescription: 'Limpieza de cristales en residencias de mayores y centros de día de Madrid: ventanas, galerías y comedores, sin molestar a los residentes. Con factura.',
+    keywords: 'limpieza cristales residencias de mayores, limpieza cristales residencia ancianos madrid, limpieza cristales centro de dia, limpieza ventanas residencia tercera edad, limpieza cristales residencias getafe leganes',
+    icon: ['fas', 'house-medical'],
+    color: '#0f766e',
+    colorPale: '#f0fdfa',
+    tag: 'Residencias',
+    content: `
+      <h2>Luz natural y cristales limpios para los residentes</h2>
+      <p>En una residencia o un centro de día, las personas mayores pasan muchas horas junto a las ventanas, en las salas comunes y en las galerías. Unos cristales limpios dejan pasar más luz natural, hacen los espacios más agradables y transmiten a las familias el cuidado del centro. En <strong>Royall Clean</strong> limpiamos los cristales de residencias de mayores y centros de día de Madrid, por dentro y por fuera, adaptándonos al funcionamiento de cada centro.</p>
+
+      <h2>Qué incluye el servicio</h2>
+      <ul>
+        <li><strong>Ventanas de habitaciones</strong>, por dentro y por fuera.</li>
+        <li><strong>Salas comunes, comedores y salas de actividades</strong>.</li>
+        <li><strong>Galerías, cerramientos y patios acristalados</strong>, donde los residentes pasan más tiempo.</li>
+        <li><strong>Puertas de cristal de la entrada y la recepción</strong>, donde más se notan las huellas.</li>
+        <li><strong>Fachadas y ventanas altas</strong>: con pértiga hasta 4 plantas y con agua pura Unger HydroPower hasta 10 metros, desde el suelo y sin andamios. Consulta la <a href="/agua-pura-altura">limpieza en altura</a>.</li>
+      </ul>
+
+      <h2>Sin alterar la rutina del centro</h2>
+      <p>Acordamos con la dirección el día y la hora de cada visita para respetar el descanso, las comidas, las actividades y las visitas de las familias, y limpiamos las habitaciones cuando el personal nos lo indica. En el exterior trabajamos con agua pura, sin detergentes, así que no quedan olores ni restos de producto.</p>
+
+      <h2>Contrato de mantenimiento y factura para el centro</h2>
+      <p>Fijamos un calendario de visitas, cada mes, cada dos meses o cada trimestre según el tamaño del centro, con un único interlocutor. Emitimos <strong>factura a nombre de la residencia o de la entidad que la gestiona</strong> en cada servicio, y trabajamos con seguro de responsabilidad civil.</p>
+
+      <h2>Zonas que cubrimos</h2>
+      <p>Damos servicio a residencias y centros de día en Madrid capital y en toda la Comunidad, también en el sur: <a href="/limpieza-cristales-getafe">Getafe</a>, <a href="/limpieza-cristales-leganes">Leganés</a>, <a href="/limpieza-cristales-fuenlabrada">Fuenlabrada</a>, <a href="/limpieza-cristales-alcorcon">Alcorcón</a>, <a href="/limpieza-cristales-mostoles">Móstoles</a>, Pinto, Parla y Valdemoro.</p>
+
+      <h2>Preguntas frecuentes sobre limpieza de cristales en residencias</h2>
+      <h3>¿La limpieza molesta a los residentes?</h3>
+      <p>No: acordamos con la dirección el día y la hora de cada visita para respetar el descanso, las comidas y las actividades, y entramos en las habitaciones solo cuando el personal nos lo indica.</p>
+      <h3>¿Qué productos utilizáis?</h3>
+      <p>En el exterior trabajamos con agua pura, sin detergentes, que no deja olores ni restos. En el interior usamos productos profesionales de limpieza de cristales, y seguimos las indicaciones que tenga el centro.</p>
+      <h3>¿Hacéis contrato y factura a nombre del centro?</h3>
+      <p>Sí: fijamos un calendario de visitas y emitimos factura a nombre de la residencia o de la entidad que la gestiona en cada servicio.</p>
+    `,
+    faqs: [
+      {
+        q: '¿La limpieza molesta a los residentes?',
+        a: 'No: acordamos con la dirección el día y la hora de cada visita para respetar el descanso, las comidas y las actividades, y entramos en las habitaciones solo cuando el personal nos lo indica.',
+      },
+      {
+        q: '¿Qué productos utilizáis?',
+        a: 'En el exterior trabajamos con agua pura, sin detergentes, que no deja olores ni restos. En el interior usamos productos profesionales de limpieza de cristales, y seguimos las indicaciones que tenga el centro.',
+      },
+      {
+        q: '¿Hacéis contrato y factura a nombre del centro?',
+        a: 'Sí: fijamos un calendario de visitas y emitimos factura a nombre de la residencia o de la entidad que la gestiona en cada servicio.',
       },
     ],
   },

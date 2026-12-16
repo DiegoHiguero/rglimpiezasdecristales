@@ -114,9 +114,9 @@
             <div class="svc-body">
               <div class="svc-body-head">
                 <span class="svc-icon svc-icon--purple"><font-awesome-icon :icon="['fas', 'building']" /></span>
-                <h3 class="svc-name">Oficinas y edificios</h3>
+                <h3 class="svc-name">Oficinas, naves y residencias</h3>
               </div>
-              <p class="svc-desc">Grandes superficies acristaladas de oficinas, edificios y naves, por dentro y por fuera, con calendario fijo.</p>
+              <p class="svc-desc">Oficinas, <router-link to="/limpieza-cristales-naves-industriales">naves industriales</router-link> y <router-link to="/limpieza-cristales-residencias">residencias de mayores</router-link>, por dentro y por fuera, con calendario fijo.</p>
               <ul class="svc-list">
                 <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Grandes cristaleras y mamparas</li>
                 <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Horarios adaptados a tu empresa</li>

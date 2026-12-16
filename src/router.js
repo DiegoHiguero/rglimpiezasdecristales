@@ -163,6 +163,8 @@ const routes = [
     { path: '/limpieza-cristales-comunidades', component: ServicioDetalle, meta: { servicio: 'limpieza-cristales-comunidades' } },
     { path: '/limpieza-cristales-locales-comerciales', component: ServicioDetalle, meta: { servicio: 'limpieza-cristales-locales-comerciales' } },
     { path: '/limpieza-cristales-oficinas', component: ServicioDetalle, meta: { servicio: 'limpieza-cristales-oficinas' } },
+    { path: '/limpieza-cristales-naves-industriales', component: ServicioDetalle, meta: { servicio: 'limpieza-cristales-naves-industriales' } },
+    { path: '/limpieza-cristales-residencias', component: ServicioDetalle, meta: { servicio: 'limpieza-cristales-residencias' } },
     // Unificada con agua pura en una sola página de altura (301 también en firebase.json)
     { path: '/limpieza-cristales-altura', redirect: '/agua-pura-altura' },
     { path: '/limpieza-agua-a-presion', component: ServicioDetalle, meta: { servicio: 'limpieza-agua-a-presion' } },

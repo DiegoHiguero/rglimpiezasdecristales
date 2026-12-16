@@ -22,6 +22,8 @@
             <li><router-link to="/limpieza-cristales-comunidades">Community cleaning</router-link></li>
             <li><router-link to="/limpieza-cristales-locales-comerciales">Shop cleaning</router-link></li>
             <li><router-link to="/limpieza-cristales-oficinas">Office window cleaning</router-link></li>
+            <li><router-link to="/limpieza-cristales-naves-industriales">Industrial units</router-link></li>
+            <li><router-link to="/limpieza-cristales-residencias">Care homes and day centres</router-link></li>
             <li><router-link to="/limpieza-agua-a-presion">Pressure washing</router-link></li>
             <li><router-link to="/en#pricing">Pricing</router-link></li>
             <li><router-link to="/blog">Blog</router-link></li>

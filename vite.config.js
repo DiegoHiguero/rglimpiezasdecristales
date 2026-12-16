@@ -131,6 +131,33 @@ const serviceRoutes = [
     ],
   },
   {
+    slug: 'limpieza-cristales-naves-industriales',
+    name: 'Limpieza de cristales en naves industriales del sur de Madrid',
+    title: 'Limpieza de Cristales en Naves Industriales, Madrid Sur',
+    description: 'Cristales de naves y oficinas en polígonos de Getafe, Leganés, Fuenlabrada, Alcorcón, Pinto y Parla: fachadas y lucernarios. Factura y presupuesto en 24 h.',
+    keywords: 'limpieza naves industriales madrid sur, limpieza cristales naves industriales, limpieza cristales poligono industrial getafe, limpieza naves leganes, limpieza naves fuenlabrada, limpieza lucernarios naves, limpieza fachada nave industrial',
+    breadcrumbLabel: 'Naves industriales',
+    faqs: [
+      { q: '¿Trabajáis en los polígonos del sur de Madrid?', a: 'Sí: Getafe, Leganés, Fuenlabrada, Alcorcón, Móstoles, Pinto, Parla, Valdemoro y Humanes, además del resto de la Comunidad de Madrid.' },
+      { q: '¿Hasta qué altura llegáis sin andamio ni plataforma?', a: 'Con pértiga telescópica hasta 4 plantas, y con agua pura Unger HydroPower hasta 10 metros, siempre trabajando desde el suelo. Para alturas mayores estudiamos cada caso.' },
+      { q: '¿Cada cuánto conviene limpiar los cristales de una nave?', a: 'Para la mayoría de naves recomendamos una limpieza cada mes o cada dos meses de la entrada y las oficinas, y cada trimestre de la fachada y los lucernarios. Lo ajustamos al polvo de la actividad y de la zona.' },
+      { q: '¿Hacéis contrato y factura a nombre de la empresa?', a: 'Sí: fijamos un calendario de visitas y emitimos factura a nombre de la empresa en cada servicio.' },
+    ],
+  },
+  {
+    slug: 'limpieza-cristales-residencias',
+    name: 'Limpieza de cristales en residencias de mayores y centros de día en Madrid',
+    title: 'Limpieza de Cristales en Residencias y Centros de Día',
+    description: 'Limpieza de cristales en residencias de mayores y centros de día de Madrid: ventanas, galerías y comedores, sin molestar a los residentes. Con factura.',
+    keywords: 'limpieza cristales residencias de mayores, limpieza cristales residencia ancianos madrid, limpieza cristales centro de dia, limpieza ventanas residencia tercera edad, limpieza cristales residencias getafe leganes',
+    breadcrumbLabel: 'Residencias y centros de día',
+    faqs: [
+      { q: '¿La limpieza molesta a los residentes?', a: 'No: acordamos con la dirección el día y la hora de cada visita para respetar el descanso, las comidas y las actividades, y entramos en las habitaciones solo cuando el personal nos lo indica.' },
+      { q: '¿Qué productos utilizáis?', a: 'En el exterior trabajamos con agua pura, sin detergentes, que no deja olores ni restos. En el interior usamos productos profesionales de limpieza de cristales, y seguimos las indicaciones que tenga el centro.' },
+      { q: '¿Hacéis contrato y factura a nombre del centro?', a: 'Sí: fijamos un calendario de visitas y emitimos factura a nombre de la residencia o de la entidad que la gestiona en cada servicio.' },
+    ],
+  },
+  {
     slug: 'limpieza-agua-a-presion',
     name: 'Limpieza con agua a presión en Madrid',
     title: 'Limpieza con Agua a Presión en Madrid',

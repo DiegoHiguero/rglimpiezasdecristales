@@ -56,7 +56,9 @@ const tipos = [
   { to: '/limpieza-cristales-hogares', icono: ['fas', 'house'], titulo: 'Viviendas', texto: 'Pisos y chalets, por dentro y por fuera' },
   { to: '/limpieza-cristales-comunidades', icono: ['fas', 'building-columns'], titulo: 'Comunidades', texto: 'Portales y cristaleras de zonas comunes' },
   { to: '/limpieza-cristales-locales-comerciales', icono: ['fas', 'store'], titulo: 'Locales comerciales', texto: 'Escaparates sin cerrar el negocio' },
-  { to: '/limpieza-cristales-oficinas', icono: ['fas', 'building'], titulo: 'Oficinas y naves', texto: 'Cristaleras, mamparas y lucernarios' },
+  { to: '/limpieza-cristales-oficinas', icono: ['fas', 'building'], titulo: 'Oficinas', texto: 'Cristaleras, mamparas y fachadas' },
+  { to: '/limpieza-cristales-naves-industriales', icono: ['fas', 'warehouse'], titulo: 'Naves industriales', texto: 'Polígonos del sur de Madrid' },
+  { to: '/limpieza-cristales-residencias', icono: ['fas', 'house-medical'], titulo: 'Residencias', texto: 'Residencias de mayores y centros de día' },
   { to: '/agua-pura-altura', icono: ['fas', 'droplet'], titulo: 'Fachadas en altura', texto: 'Agua pura hasta 10 metros sin andamios' },
   { to: '/limpieza-placas-solares', icono: ['fas', 'solar-panel'], titulo: 'Placas solares', texto: 'Agua desmineralizada, sin químicos' },
 ];
