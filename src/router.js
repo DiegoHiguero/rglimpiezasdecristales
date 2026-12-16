@@ -90,8 +90,8 @@ const redirigeAdminAlPanel = async (to, from, next) => {
 
 // La marca solo cabe si el título no pasa de ~60 caracteres (Google corta el resto)
 const conMarca = (t) => (`${t} | Royall Clean`.length <= 60 ? `${t} | Royall Clean` : t);
-const BASE_TITLE = 'Limpieza de Cristales en Madrid | Royall Clean';
-const BASE_DESC  = 'Limpieza de cristales y ventanas en Madrid para hogares, comunidades y locales. Más de 13 años de experiencia. ¡Presupuesto gratis en 24 h! ☎ 625 950 506';
+const BASE_TITLE = 'Empresa de Limpieza de Cristales en Madrid | Royall Clean';
+const BASE_DESC  = 'Empresa de limpieza de cristales profesional en Madrid: oficinas, naves, comercios, comunidades y hogares. Con seguro y factura. Presupuesto en 24 h.';
 
 const EN_TITLE = 'Window & Glass Cleaning in Madrid | Royall Clean';
 const EN_DESC  = 'Window and glass cleaning in Madrid for homes, communities and shops. Over 13 years of experience. Free quote within 24 h! ☎ +34 625 950 506';

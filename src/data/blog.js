@@ -6,8 +6,52 @@ import imgPaloma       from '../assets/img/paloma.webp';
 import imgCintaAdhesiva from '../assets/img/cintaadhesiva.webp';
 import imgPlacasSolares from '../assets/img/limpieza-placas-solares-pertiga.webp';
 import imgCondensacion from '../assets/img/leganes-cerramiento-terraza.webp';
+import imgOficinaNave  from '../assets/img/20260528_140444.webp';
 
 export const articles = [
+  {
+    slug: 'cada-cuanto-limpiar-cristales-oficina-nave',
+    title: 'Cada cuánto limpiar los cristales de una oficina o nave',
+    excerpt: 'Es la pregunta que más me hacen las empresas antes de contratar: ¿cada cuánto hay que limpiar los cristales? Depende del tipo de edificio, de la zona y de la imagen que quieras dar. Aquí tienes una guía práctica.',
+    date: '2026-12-16',
+    dateLabel: '16 de diciembre de 2026',
+    season: 'Empresas',
+    icon: ['fas', 'building'],
+    image: imgOficinaNave,
+    color: '#7c3aed',
+    colorPale: '#f5f3ff',
+    metaDescription: 'Cada cuánto limpiar los cristales de oficinas, naves, comercios y residencias: frecuencias recomendadas, qué influye y cómo organizar el mantenimiento.',
+    content: `
+      <p>Es la pregunta que más me hacen las empresas antes de contratar: <strong>¿cada cuánto hay que limpiar los cristales?</strong> No hay una respuesta única. Depende del tipo de edificio, de dónde está, de cuánta gente entra y de la imagen que quieras dar. Te dejo una guía práctica con las frecuencias que mejor funcionan en cada caso.</p>
+
+      <h2>Frecuencias recomendadas según el tipo de edificio</h2>
+      <ul>
+        <li><strong>Escaparates y entradas de atención al público</strong>: cada 15 días. Es lo primero que ve un cliente, y las huellas, el polvo y las marcas de lluvia se notan enseguida.</li>
+        <li><strong>Oficinas</strong>: ventanas y mamparas interiores cada mes; la puerta de entrada y la recepción, cada 15 días.</li>
+        <li><strong>Fachadas acristaladas de oficinas y edificios</strong>: cada 1 o 2 meses, según la zona y la orientación.</li>
+        <li><strong>Naves industriales</strong>: las oficinas y la entrada de la nave, cada mes o cada 2 meses; la fachada y los ventanales altos, cada 2 o 3 meses. En polígonos con mucho tráfico de camiones o con obras cerca, conviene acortar los plazos.</li>
+        <li><strong>Lucernarios y claraboyas</strong>: una o dos veces al año como mínimo. Con el tiempo se cubren de polvo, hojas y excrementos de pájaros, y la nave pierde luz natural.</li>
+        <li><strong>Residencias y centros de día</strong>: zonas comunes cada 15 días o cada mes, para que residentes y familias encuentren siempre todo cuidado.</li>
+      </ul>
+
+      <h2>Qué hace que los cristales se ensucien antes</h2>
+      <ul>
+        <li><strong>La ubicación</strong>: un polígono, una carretera con mucho tráfico o una obra cercana llenan los cristales de polvo en pocas semanas.</li>
+        <li><strong>La lluvia y la orientación</strong>: las fachadas que reciben la lluvia de lleno acumulan más cercos y marcas.</li>
+        <li><strong>Los árboles y los pájaros</strong>: dejan polen, resina, hojas y excrementos, sobre todo en primavera y otoño.</li>
+        <li><strong>La actividad</strong>: la carga y descarga, los muelles de la nave o una entrada con mucho paso de gente ensucian puertas y cristaleras bajas.</li>
+      </ul>
+
+      <h2>Señales de que toca limpiar</h2>
+      <p>Si con el sol de la tarde ves una capa de polvo, si quedan marcas de la última lluvia o si notas que entra menos luz que antes, los cristales ya están pidiendo una limpieza. En una oficina o una nave, además, un cristal sucio da una imagen de descuido a clientes, proveedores y trabajadores.</p>
+
+      <h2>Por qué conviene un calendario fijo</h2>
+      <p>Con un contrato de mantenimiento no tienes que acordarte de llamar: fijamos el día y la hora de cada visita y los cristales están siempre limpios, sin acumular suciedad difícil. Trabajamos sin parar tu actividad, con seguro de responsabilidad civil y factura a nombre de la empresa. Para las zonas altas usamos pértiga hasta 4 plantas y agua pura hasta 10 metros, desde el suelo y sin andamios.</p>
+
+      <h2>Limpieza de cristales para empresas en el sur de Madrid</h2>
+      <p>Trabajamos con <a href="/limpieza-cristales-oficinas">oficinas</a>, <a href="/limpieza-cristales-naves-industriales">naves industriales</a>, <a href="/limpieza-cristales-locales-comerciales">comercios</a>, <a href="/limpieza-cristales-residencias">residencias</a> y <a href="/limpieza-cristales-comunidades">comunidades</a> de toda la Comunidad de Madrid, sobre todo en <a href="/limpieza-cristales-getafe">Getafe</a>, <a href="/limpieza-cristales-leganes">Leganés</a>, <a href="/limpieza-cristales-fuenlabrada">Fuenlabrada</a>, <a href="/limpieza-cristales-alcorcon">Alcorcón</a>, <a href="/limpieza-cristales-mostoles">Móstoles</a> y <a href="/limpieza-cristales-grinon">Griñón</a>. Si me cuentas cómo es tu edificio, te recomiendo la frecuencia que mejor le va y te paso un presupuesto cerrado en menos de 24 horas. <a href="/contacto">Pide tu presupuesto aquí</a>.</p>
+    `,
+  },
   {
     slug: 'cristales-empanados-condensacion-ventanas',
     title: 'Cristales empañados: cómo evitar la condensación',

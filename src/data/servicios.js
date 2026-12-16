@@ -14,6 +14,9 @@ import imgGrafitis from '../assets/img/grafitis.webp';
 import imgVinilos  from '../assets/img/vinilo.webp';
 import imgPremiumCristalera from '../assets/img/cristalera-terraza.webp';
 import imgPremiumTecho from '../assets/img/techo-cristal-terraza-las-rozas.webp';
+import imgGrinonEntrada  from '../assets/img/20260528_140712.webp';
+import imgGrinonMamparas from '../assets/img/20260528_140011.webp';
+import imgGrinonVentanal from '../assets/img/20260528_140444.webp';
 
 export const servicios = [
   {
@@ -355,6 +358,10 @@ export const servicios = [
     keywords: 'limpieza cristales oficinas madrid, limpieza mamparas oficina, limpieza cristales edificios empresas, limpieza fachadas acristaladas madrid, limpieza cristales naves industriales',
     icon: ['fas', 'building'],
     image: imgOficinas,
+    galeria: [
+      { tipo: 'img', src: imgGrinonEntrada, pie: 'Entrada acristalada de oficinas en Griñón' },
+      { tipo: 'img', src: imgGrinonVentanal, pie: 'Ventanales de oficina con vistas al polígono' },
+    ],
     color: '#7c3aed',
     colorPale: '#f5f3ff',
     tag: 'Empresas',
@@ -419,6 +426,10 @@ export const servicios = [
     keywords: 'limpieza naves industriales madrid sur, limpieza cristales naves industriales, limpieza cristales poligono industrial getafe, limpieza naves leganes, limpieza naves fuenlabrada, limpieza lucernarios naves, limpieza fachada nave industrial',
     icon: ['fas', 'warehouse'],
     image: imgNaves,
+    galeria: [
+      { tipo: 'img', src: imgGrinonMamparas, pie: 'Mamparas de las oficinas de una nave en Griñón' },
+      { tipo: 'img', src: imgOficinas, pie: 'Edificio acristalado de empresa en Griñón' },
+    ],
     color: '#475569',
     colorPale: '#f1f5f9',
     tag: 'Naves industriales',

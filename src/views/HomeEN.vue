@@ -666,6 +666,11 @@ function getCookie(cname: string): string {
 }
 :root:not([data-theme="dark"]) .prof { color: #1e293b; }
 :root:not([data-theme="dark"]) .hero-eyebrow { color: #2563eb; }
+/* Móvil: la línea pequeña cabe entera; si no, se reparte en dos líneas iguales */
+.hero-eyebrow { text-wrap: balance; }
+@media (max-width: 575.98px) {
+  .hero-eyebrow { font-size: clamp(0.62rem, 3.05vw, 0.8rem); letter-spacing: 0.04em; }
+}
 :root:not([data-theme="dark"]) .hero-panel .textAnimation {
   background: linear-gradient(90deg, #2563eb 0%, #3b82f6 50%, #2563eb 100%);
   background-clip: text;

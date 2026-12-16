@@ -12,6 +12,13 @@ const conMarca = (t) => (`${t} | Royall Clean`.length <= 60 ? `${t} | Royall Cle
 
 const blogRoutes = [
   {
+    slug: 'cada-cuanto-limpiar-cristales-oficina-nave',
+    title: 'Cada cuánto limpiar los cristales de una oficina o nave',
+    description: 'Cada cuánto limpiar los cristales de oficinas, naves, comercios y residencias: frecuencias recomendadas, qué influye y cómo organizar el mantenimiento.',
+    keywords: 'cada cuanto limpiar cristales oficina, frecuencia limpieza cristales empresa, limpieza cristales naves industriales, mantenimiento cristales oficinas madrid, limpieza lucernarios nave, contrato limpieza cristales empresa',
+    date: '2026-12-16',
+  },
+  {
     slug: 'cristales-empanados-condensacion-ventanas',
     title: 'Cristales empañados: cómo evitar la condensación',
     description: 'Por qué se empañan los cristales en invierno y cómo evitar la condensación y el moho en ventanas y marcos. Consejos de un limpiacristales de Madrid.',
