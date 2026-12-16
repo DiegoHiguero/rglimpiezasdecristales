@@ -36,7 +36,7 @@ const TEXTOS = {
     pasos: [
       { icon: ['fas', 'comments'], titulo: 'Me cuentas qué necesitas', texto: 'Por WhatsApp, por teléfono o con el formulario. Si me mandas unas fotos de los cristales, mejor.' },
       { icon: ['fas', 'calendar-days'], titulo: 'Presupuesto y día acordado', texto: 'Te paso un presupuesto cerrado y gratis en menos de 24 h, y fijamos el día y la hora que te vengan bien.' },
-      { icon: ['fas', 'hand-sparkles'], titulo: 'Cristales impecables', texto: 'Con seguro y factura. Si quieres, los mantenemos cada 15 días, cada mes o cuando lo necesites.' },
+      { icon: ['fas', 'hand-sparkles'], titulo: 'Listo y sin marcas', texto: 'Con seguro y factura. Si quieres, los mantenemos cada 15 días, cada mes o cuando lo necesites.' },
     ],
   },
   en: {
@@ -47,7 +47,7 @@ const TEXTOS = {
     pasos: [
       { icon: ['fas', 'comments'], titulo: 'Tell me what you need', texto: 'By WhatsApp, phone or the form. A few photos of the windows help a lot.' },
       { icon: ['fas', 'calendar-days'], titulo: 'Quote and an agreed day', texto: 'You get a fixed, free quote within 24 h, and we agree on the day and time that suit you.' },
-      { icon: ['fas', 'hand-sparkles'], titulo: 'Spotless windows', texto: 'Insured and invoiced. If you like, we keep them clean every 15 days, every month or whenever you need.' },
+      { icon: ['fas', 'hand-sparkles'], titulo: 'Done, streak-free', texto: 'Insured and invoiced. If you like, we keep them clean every 15 days, every month or whenever you need.' },
     ],
   },
 };

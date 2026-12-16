@@ -13,7 +13,7 @@ import posterObras from '../assets/img/video-fin-de-obra-poster.webp';
 import imgGrafitis from '../assets/img/grafitis.webp';
 import imgVinilos  from '../assets/img/vinilo.webp';
 import imgPremiumCristalera from '../assets/img/cristalera-terraza.webp';
-import imgPremiumTecho from '../assets/img/20260324_122426.webp';
+import imgPremiumTecho from '../assets/img/techo-cristal-terraza-las-rozas.webp';
 
 export const servicios = [
   {
@@ -148,13 +148,13 @@ export const servicios = [
     breadcrumbLabel: 'Viviendas premium',
     title: 'Limpieza de cristales en chalets y viviendas de lujo en Madrid',
     excerpt: 'Ventanales de suelo a techo, salones de doble altura, barandillas y techos de cristal de chalets, áticos y viviendas premium, con el cuidado y la discreción que merece tu casa.',
-    metaTitle: 'Limpieza de Cristales en Chalets y Viviendas de Lujo',
+    metaTitle: 'Limpieza de Cristales en Chalets de Lujo en Madrid',
     metaDescription: 'Limpieza de cristales en chalets, áticos y viviendas de lujo en Pozuelo, La Moraleja, Las Rozas y Majadahonda: ventanales, barandillas y techos de cristal.',
-    keywords: 'limpieza cristales chalets madrid, limpieza cristales viviendas de lujo, limpieza ventanales chalet, limpieza cristales la moraleja, limpieza cristales somosaguas, limpieza cristales aticos madrid, limpieza barandillas cristal, limpieza cristales casas premium',
+    keywords: 'limpieza cristales chalets madrid, limpieza cristales viviendas de lujo, limpieza ventanales chalet, limpieza cristales la moraleja, limpieza cristales somosaguas, limpieza cristales aticos madrid, limpieza barandillas cristal, limpieza cristales casas premium, limpieza ventanales gran formato, limpieza lucernarios y claraboyas, limpieza cristales agua pura chalet, mantenimiento cristales vivienda de lujo',
     icon: ['fas', 'gem'],
     image: imgHogares,
     galeria: [
-      { tipo: 'img', src: imgPremiumCristalera, pie: 'Cristalera de terraza' },
+      { tipo: 'img', src: imgPremiumCristalera, pie: 'Cristalera de terraza de un chalet en Madrid' },
       { tipo: 'img', src: imgPremiumTecho, pie: 'Techo de cristal de terraza en Las Rozas' },
     ],
     color: '#b45309',
@@ -166,7 +166,7 @@ export const servicios = [
 
       <h2>Qué limpiamos</h2>
       <ul>
-        <li><strong>Ventanales de suelo a techo</strong> y puertas correderas al jardín o a la terraza, con marcos, guías y juntas.</li>
+        <li><strong>Ventanales de gran formato y de suelo a techo</strong>, y puertas correderas al jardín o a la terraza, con marcos, guías y juntas.</li>
         <li><strong>Fachadas y salones de doble altura</strong>: con pértiga hasta 4 plantas y con agua pura Unger HydroPower hasta 10 metros, desde el suelo y sin andamios. Consulta la <a href="/agua-pura-altura">limpieza en altura</a>.</li>
         <li><strong>Barandillas de cristal</strong> de escaleras, terrazas y piscinas.</li>
         <li><strong>Techos de cristal, pérgolas, porches, lucernarios y claraboyas</strong>.</li>
@@ -174,6 +174,9 @@ export const servicios = [
         <li><strong>Mamparas y espejos grandes</strong> de baños y vestidores.</li>
         <li><strong>Placas solares del tejado</strong>: consulta nuestra <a href="/limpieza-placas-solares">limpieza de placas solares</a>.</li>
       </ul>
+
+      <h2>Agua pura y cuidado de los materiales</h2>
+      <p>En los cristales altos y exteriores usamos <strong>agua pura</strong> con el sistema Unger HydroPower: no lleva cal ni jabón, así que el cristal se seca sin cercos ni restos y se mantiene limpio más tiempo. Limpiamos también los marcos, sean de aluminio, PVC, madera o acero, con cuidado de no manchar la piedra, el mármol, la tarima o el mobiliario que haya alrededor.</p>
 
       <h2>Discreción y cuidado en cada visita</h2>
       <p>Trabajamos con cuidado de suelos, alfombras y mobiliario, y dejamos todo recogido al terminar. Si no vas a estar en casa, coordinamos la visita con el personal de servicio, el conserje o la persona que nos indiques. Trabajamos con seguro de responsabilidad civil y emitimos factura en cada servicio.</p>

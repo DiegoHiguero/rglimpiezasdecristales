@@ -42,22 +42,22 @@
 
       <div class="svc-card animate-on-scroll">
         <div class="svc-img-wrap">
-          <img src="../../assets/img/casamadera.webp" class="svc-img" alt="Limpieza de cristales en hogares" />
+          <img src="../../assets/img/unger-oficinas.webp" class="svc-img" style="object-position: center top" alt="Limpieza de cristales en empresas" />
           <div class="svc-overlay"></div>
-          <span class="svc-tag svc-tag--green">Hogares</span>
+          <span class="svc-tag svc-tag--purple">Empresas</span>
         </div>
         <div class="svc-body">
           <div class="svc-body-head">
-            <span class="svc-icon svc-icon--green"><font-awesome-icon :icon="['fas', 'house']" /></span>
-            <h3 class="svc-name">Casas y apartamentos</h3>
+            <span class="svc-icon svc-icon--purple"><font-awesome-icon :icon="['fas', 'building']" /></span>
+            <h3 class="svc-name">Oficinas, naves y residencias</h3>
           </div>
-          <p class="svc-desc">Pisos, casas y <router-link to="/limpieza-cristales-viviendas-premium">chalets premium</router-link>. Cristales, balcones y terrazas con la máxima dedicación.</p>
+          <p class="svc-desc">Oficinas, <router-link to="/limpieza-cristales-naves-industriales">naves industriales</router-link> y <router-link to="/limpieza-cristales-residencias">residencias de mayores</router-link>, por dentro y por fuera, con calendario fijo.</p>
           <ul class="svc-list">
-            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Interior y exterior incluidos</li>
-            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Marcos, juntas y barandillas</li>
-            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Productos 100% ecológicos</li>
+            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Grandes cristaleras y mamparas</li>
+            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Horarios adaptados a tu empresa</li>
+            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Contrato y factura para empresas</li>
           </ul>
-          <router-link to="/limpieza-cristales-hogares" class="svc-btn">Saber más</router-link>
+          <router-link to="/limpieza-cristales-oficinas" class="svc-btn">Saber más</router-link>
         </div>
       </div>
 
@@ -105,24 +105,24 @@
 
       <TransitionGroup name="svc-reveal">
 
-          <div class="svc-card svc-card--extra" data-stagger="1" v-if="mostrarTodas" key="oficinas">
+          <div class="svc-card svc-card--extra" data-stagger="1" v-if="mostrarTodas" key="hogares">
             <div class="svc-img-wrap">
-              <img src="../../assets/img/unger-oficinas.webp" class="svc-img" style="object-position: center top" alt="Limpieza de cristales en empresas" />
+              <img src="../../assets/img/casamadera.webp" class="svc-img" alt="Limpieza de cristales en hogares" />
               <div class="svc-overlay"></div>
-              <span class="svc-tag svc-tag--purple">Empresas</span>
+              <span class="svc-tag svc-tag--green">Hogares</span>
             </div>
             <div class="svc-body">
               <div class="svc-body-head">
-                <span class="svc-icon svc-icon--purple"><font-awesome-icon :icon="['fas', 'building']" /></span>
-                <h3 class="svc-name">Oficinas, naves y residencias</h3>
+                <span class="svc-icon svc-icon--green"><font-awesome-icon :icon="['fas', 'house']" /></span>
+                <h3 class="svc-name">Casas y apartamentos</h3>
               </div>
-              <p class="svc-desc">Oficinas, <router-link to="/limpieza-cristales-naves-industriales">naves industriales</router-link> y <router-link to="/limpieza-cristales-residencias">residencias de mayores</router-link>, por dentro y por fuera, con calendario fijo.</p>
+              <p class="svc-desc">Pisos, casas y <router-link to="/limpieza-cristales-viviendas-premium">chalets premium</router-link>. Cristales, balcones y terrazas con la máxima dedicación.</p>
               <ul class="svc-list">
-                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Grandes cristaleras y mamparas</li>
-                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Horarios adaptados a tu empresa</li>
-                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Contrato y factura para empresas</li>
+                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Interior y exterior incluidos</li>
+                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Marcos, juntas y barandillas</li>
+                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Productos 100% ecológicos</li>
               </ul>
-              <router-link to="/limpieza-cristales-oficinas" class="svc-btn">Saber más</router-link>
+              <router-link to="/limpieza-cristales-hogares" class="svc-btn">Saber más</router-link>
             </div>
           </div>
 

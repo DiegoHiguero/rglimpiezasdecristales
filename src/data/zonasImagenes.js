@@ -2,7 +2,7 @@
 // archivo lo carga vite.config.js con Node, que no sabe importar imágenes.
 import imgGetafe   from '../assets/img/20261006-fachada-acristalada.webp';
 import imgGrinon   from '../assets/img/20260528_141113.webp';
-import imgLasRozas from '../assets/img/20260324_122426.webp';
+import imgLasRozas from '../assets/img/techo-cristal-terraza-las-rozas.webp';
 import imgMadrid   from '../assets/img/IMG-20230901-WA0000.webp';
 import imgPozuelo  from '../assets/img/casamadera.webp';
 import imgLeganes  from '../assets/img/leganes-cerramiento-terraza.webp';

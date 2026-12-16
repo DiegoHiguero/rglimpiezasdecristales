@@ -9,7 +9,7 @@
              el vídeo en el móvil a la derecha, a toda la altura del bloque -->
         <div class="hero-panel w-100">
           <h1 class="hero-title">
-            <span class="hero-eyebrow">Window cleaning in Madrid</span>
+            <span class="hero-eyebrow">Window cleaning in Madrid </span>
             <span class="prof">So clean they <br class="br-movil">look invisible</span>
           </h1>
           <p class="textAnimation hero-sub">Offices, industrial units, shops and communities. High windows too, no scaffolding.</p>
@@ -143,9 +143,9 @@
     <!-- Order matches the nav menu (About · Services · Work · Pricing) so
          clicking through the nav always scrolls down, never jumps back up. -->
     <HomeServiciosEN />
+    <HomeEmpresas lang="en" />
     <HomeComoTrabajo lang="en" />
     <HomeGaleriaEN />
-    <HomeEmpresas lang="en" />
     <HomeSobreMiEN />
     <HomeTestimoniosEN />
     <HomePreciosEN :card-buttons="false" />

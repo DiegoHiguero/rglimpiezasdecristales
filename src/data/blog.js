@@ -5,8 +5,57 @@ import imgOtono        from '../assets/img/hojas-otono.webp';
 import imgPaloma       from '../assets/img/paloma.webp';
 import imgCintaAdhesiva from '../assets/img/cintaadhesiva.webp';
 import imgPlacasSolares from '../assets/img/limpieza-placas-solares-pertiga.webp';
+import imgCondensacion from '../assets/img/leganes-cerramiento-terraza.webp';
 
 export const articles = [
+  {
+    slug: 'cristales-empanados-condensacion-ventanas',
+    title: 'Cristales empañados: cómo evitar la condensación',
+    excerpt: 'Ventanas mojadas por la mañana, gotas en el marco y manchas negras en las juntas: la condensación es el problema de los cristales en invierno. Te explico por qué aparece y cómo evitarla.',
+    date: '2026-12-16',
+    dateLabel: '16 de diciembre de 2026',
+    season: 'Invierno',
+    icon: ['fas', 'snowflake'],
+    image: imgCondensacion,
+    color: '#0369a1',
+    colorPale: '#f0f9ff',
+    metaDescription: 'Por qué se empañan los cristales en invierno y cómo evitar la condensación y el moho en ventanas y marcos. Consejos de un limpiacristales de Madrid.',
+    content: `
+      <p>En invierno es muy habitual levantarse y encontrar las ventanas empañadas, con gotas de agua resbalando hasta el marco. No es suciedad: es <strong>condensación</strong>. Si se repite todos los días, acaba dejando marcas en el cristal, agua estancada en las guías y manchas negras de moho en las juntas. Te explico por qué aparece y qué puedes hacer para evitarla.</p>
+
+      <h2>¿Por qué se empañan los cristales?</h2>
+      <p>El aire de dentro de casa está más caliente y lleva más humedad que el de fuera. Cuando ese aire toca el cristal, que está frío, se enfría de golpe y el vapor de agua se convierte en gotitas. Es lo mismo que pasa con un vaso de agua fría en verano.</p>
+      <p>La humedad sale de la vida diaria: ducharse, cocinar, tender la ropa dentro de casa, las plantas e incluso la respiración mientras dormimos. Por eso la condensación suele ser mayor por la mañana y en los dormitorios, la cocina y el baño.</p>
+
+      <h2>Por dentro, por fuera o entre los dos cristales</h2>
+      <h3>Empañado por dentro</h3>
+      <p>Es el caso más común y significa que hay demasiada humedad en la casa. Se soluciona ventilando y controlando la humedad, como te cuento más abajo.</p>
+      <h3>Empañado por fuera</h3>
+      <p>Pasa algunas mañanas frías en ventanas con buen aislamiento: el cristal exterior no recibe el calor de la casa y se queda tan frío que el rocío se condensa en él. Es normal, incluso indica que la ventana aísla bien, y desaparece en cuanto sale el sol.</p>
+      <h3>Empañado entre los dos cristales</h3>
+      <p>Si el vaho está <strong>dentro</strong> del doble acristalamiento y no se quita ni por dentro ni por fuera, la cámara de aire ha perdido la estanqueidad. Eso no se arregla limpiando: hay que cambiar el vidrio, así que consúltalo con tu cristalero o carpintero.</p>
+
+      <h2>Cómo evitar la condensación</h2>
+      <ul>
+        <li><strong>Ventila cada día</strong>: con 10 minutos por la mañana, abriendo ventanas enfrentadas, se renueva el aire húmedo de la noche sin enfriar la casa.</li>
+        <li><strong>Usa el extractor</strong> al ducharte y al cocinar, y cierra la puerta del baño y de la cocina mientras tanto.</li>
+        <li><strong>Evita tender la ropa dentro</strong> de casa o, si no hay otra opción, hazlo en una habitación ventilada o con un deshumidificador.</li>
+        <li><strong>Vigila la humedad</strong>: lo ideal es mantenerla entre el 40 y el 60 %. Un higrómetro barato te dice en qué punto estás.</li>
+        <li><strong>Deja circular el aire</strong> junto a las ventanas: no pegues muebles ni cortinas gruesas al cristal y sube las persianas durante el día.</li>
+        <li><strong>Mantén una temperatura estable</strong>: los cambios bruscos de calefacción favorecen que el cristal se quede frío y se empañe.</li>
+      </ul>
+
+      <h2>Qué hacer con el agua que ya se ha condensado</h2>
+      <p>Si una mañana las ventanas amanecen mojadas, sécalas con una rasqueta o un paño de microfibra, empezando por arriba y terminando en el <strong>perfil inferior y las guías</strong>, que es donde se acumula el agua. Comprueba también que los desagües de las ventanas correderas no estén tapados por polvo u hojas, para que el agua pueda salir.</p>
+
+      <h2>Cuidado con el moho en juntas y marcos</h2>
+      <p>Cuando la condensación se repite durante semanas, aparecen puntos negros en las gomas, en las juntas de silicona y en las esquinas del marco. Es moho, y conviene quitarlo pronto: limpia la zona con un producto antimoho o con agua y vinagre, sécala bien y ventila más a menudo. Si la junta de silicona está muy negra o despegada, lo mejor es cambiarla.</p>
+
+      <h2>La limpieza de cristales en invierno</h2>
+      <p>La condensación arrastra polvo y deja cercos al secarse, así que en invierno los cristales se ensucian antes por dentro. En cada limpieza no solo dejamos el cristal sin marcas: limpiamos también <strong>marcos, guías y juntas</strong>, que es donde se acumulan el agua y la suciedad. Si quieres olvidarte, podemos mantenerlos cada 15 días, cada mes o cuando lo necesites, el día y la hora que acordemos.</p>
+      <p>Trabajamos en viviendas, <a href="/limpieza-cristales-hogares">casas y pisos</a>, <a href="/limpieza-cristales-oficinas">oficinas</a> y <a href="/limpieza-cristales-locales-comerciales">locales comerciales</a> de toda la Comunidad de Madrid. <a href="/contacto">Pídeme presupuesto</a> y te respondo en menos de 24 horas.</p>
+    `,
+  },
   {
     slug: 'limpieza-paneles-solares-otono-guia-paso-a-paso',
     title: 'Limpieza de paneles solares en otoño: guía paso a paso',

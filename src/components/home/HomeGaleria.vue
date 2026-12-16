@@ -165,7 +165,7 @@ import img2025Sep     from '../../assets/img/20250917_131013.webp';
 import img2023Ene     from '../../assets/img/20230119_110356.webp';
 import img20260311    from '../../assets/img/20260311_121255.webp';
 import img20260319    from '../../assets/img/20260319_124222.webp';
-import img20260324    from '../../assets/img/20260324_122426.webp';
+import img20260324    from '../../assets/img/techo-cristal-terraza-las-rozas.webp';
 import img20260528b   from '../../assets/img/20260528_140444.webp';
 import imgPadelVacio  from '../../assets/img/padel-cristales-vacio.webp';
 import imgComunidad   from '../../assets/img/comunidad-pertiga-fachada.webp';

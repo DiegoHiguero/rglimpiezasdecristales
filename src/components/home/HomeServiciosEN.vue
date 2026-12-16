@@ -42,22 +42,22 @@
 
       <div class="svc-card animate-on-scroll">
         <div class="svc-img-wrap">
-          <img src="../../assets/img/casamadera.webp" class="svc-img" alt="Window cleaning for homes" />
+          <img src="../../assets/img/unger-oficinas.webp" class="svc-img" style="object-position: center top" alt="Window cleaning for companies" />
           <div class="svc-overlay"></div>
-          <span class="svc-tag svc-tag--green">Homes</span>
+          <span class="svc-tag svc-tag--purple">Companies</span>
         </div>
         <div class="svc-body">
           <div class="svc-body-head">
-            <span class="svc-icon svc-icon--green"><font-awesome-icon :icon="['fas', 'house']" /></span>
-            <h3 class="svc-name">Houses and flats</h3>
+            <span class="svc-icon svc-icon--purple"><font-awesome-icon :icon="['fas', 'building']" /></span>
+            <h3 class="svc-name">Offices, industrial units and care homes</h3>
           </div>
-          <p class="svc-desc">Flats, houses and <router-link to="/limpieza-cristales-viviendas-premium">luxury villas</router-link>. Windows, balconies and terraces with the utmost care.</p>
+          <p class="svc-desc">Offices, <router-link to="/limpieza-cristales-naves-industriales">industrial units</router-link> and <router-link to="/limpieza-cristales-residencias">care homes</router-link>, inside and out, on a fixed schedule.</p>
           <ul class="svc-list">
-            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Interior and exterior included</li>
-            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Frames, seals and railings</li>
-            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />100% eco-friendly products</li>
+            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Large glass walls and partitions</li>
+            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Schedules adapted to your business</li>
+            <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Contract and business invoicing</li>
           </ul>
-          <router-link to="/limpieza-cristales-hogares" class="svc-btn">Learn more</router-link>
+          <router-link to="/limpieza-cristales-oficinas" class="svc-btn">Learn more</router-link>
         </div>
       </div>
 
@@ -105,24 +105,24 @@
 
       <TransitionGroup name="svc-reveal">
 
-          <div class="svc-card svc-card--extra" data-stagger="1" v-if="mostrarTodas" key="oficinas">
+          <div class="svc-card svc-card--extra" data-stagger="1" v-if="mostrarTodas" key="hogares">
             <div class="svc-img-wrap">
-              <img src="../../assets/img/unger-oficinas.webp" class="svc-img" style="object-position: center top" alt="Window cleaning for companies" />
+              <img src="../../assets/img/casamadera.webp" class="svc-img" alt="Window cleaning for homes" />
               <div class="svc-overlay"></div>
-              <span class="svc-tag svc-tag--purple">Companies</span>
+              <span class="svc-tag svc-tag--green">Homes</span>
             </div>
             <div class="svc-body">
               <div class="svc-body-head">
-                <span class="svc-icon svc-icon--purple"><font-awesome-icon :icon="['fas', 'building']" /></span>
-                <h3 class="svc-name">Offices, industrial units and care homes</h3>
+                <span class="svc-icon svc-icon--green"><font-awesome-icon :icon="['fas', 'house']" /></span>
+                <h3 class="svc-name">Houses and flats</h3>
               </div>
-              <p class="svc-desc">Offices, <router-link to="/limpieza-cristales-naves-industriales">industrial units</router-link> and <router-link to="/limpieza-cristales-residencias">care homes</router-link>, inside and out, on a fixed schedule.</p>
+              <p class="svc-desc">Flats, houses and <router-link to="/limpieza-cristales-viviendas-premium">luxury villas</router-link>. Windows, balconies and terraces with the utmost care.</p>
               <ul class="svc-list">
-                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Large glass walls and partitions</li>
-                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Schedules adapted to your business</li>
-                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Contract and business invoicing</li>
+                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Interior and exterior included</li>
+                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />Frames, seals and railings</li>
+                <li><font-awesome-icon :icon="['fas', 'check']" class="svc-check" />100% eco-friendly products</li>
               </ul>
-              <router-link to="/limpieza-cristales-oficinas" class="svc-btn">Learn more</router-link>
+              <router-link to="/limpieza-cristales-hogares" class="svc-btn">Learn more</router-link>
             </div>
           </div>
 

@@ -12,6 +12,13 @@ const conMarca = (t) => (`${t} | Royall Clean`.length <= 60 ? `${t} | Royall Cle
 
 const blogRoutes = [
   {
+    slug: 'cristales-empanados-condensacion-ventanas',
+    title: 'Cristales empañados: cómo evitar la condensación',
+    description: 'Por qué se empañan los cristales en invierno y cómo evitar la condensación y el moho en ventanas y marcos. Consejos de un limpiacristales de Madrid.',
+    keywords: 'cristales empañados, condensacion ventanas, ventanas empañadas por dentro, evitar condensacion cristales, moho en ventanas, humedad en ventanas invierno, doble acristalamiento empañado',
+    date: '2026-12-16',
+  },
+  {
     slug: 'limpieza-paneles-solares-otono-guia-paso-a-paso',
     title: 'Limpieza de paneles solares en otoño: guía paso a paso',
     description: 'Guía de limpieza de paneles solares en otoño: pasos, errores a evitar y frecuencia recomendada para comercios, oficinas y comunidades en Madrid.',
@@ -27,7 +34,7 @@ const blogRoutes = [
   },
   {
     slug: 'limpieza-cristales-primavera-polen-pajaros-insectos',
-    title: 'Limpieza de cristales en primavera: polen, pájaros e insectos',
+    title: 'Limpieza de cristales en primavera: polen y pájaros',
     description: 'Limpieza de cristales en primavera: cómo quitar polen, heces de pájaros e insectos de escaparates y ventanas. Guía profesional para negocios en Madrid.',
     keywords: 'limpieza cristales primavera, eliminar polen cristales, limpiar heces pajaros cristal, escaparates primavera madrid',
     date: '2026-06-05',
@@ -48,7 +55,7 @@ const blogRoutes = [
   },
   {
     slug: 'como-limpiar-cristales-despues-del-invierno',
-    title: 'Cómo limpiar cristales después del invierno: guía para negocios y comercios',
+    title: 'Limpiar cristales tras el invierno: guía para comercios',
     description: 'Cómo limpiar cristales después del invierno y quitar el polen de los escaparates. Guía profesional de primavera para negocios y comercios en Madrid.',
     keywords: 'limpiar cristales despues invierno, limpieza escaparates primavera, cristales negocios madrid, eliminar suciedad invierno cristal',
     date: '2026-03-20',
@@ -94,9 +101,9 @@ const serviceRoutes = [
   {
     slug: 'limpieza-cristales-viviendas-premium',
     name: 'Limpieza de cristales en chalets y viviendas de lujo en Madrid',
-    title: 'Limpieza de Cristales en Chalets y Viviendas de Lujo',
+    title: 'Limpieza de Cristales en Chalets de Lujo en Madrid',
     description: 'Limpieza de cristales en chalets, áticos y viviendas de lujo en Pozuelo, La Moraleja, Las Rozas y Majadahonda: ventanales, barandillas y techos de cristal.',
-    keywords: 'limpieza cristales chalets madrid, limpieza cristales viviendas de lujo, limpieza ventanales chalet, limpieza cristales la moraleja, limpieza cristales somosaguas, limpieza cristales aticos madrid, limpieza barandillas cristal, limpieza cristales casas premium',
+    keywords: 'limpieza cristales chalets madrid, limpieza cristales viviendas de lujo, limpieza ventanales chalet, limpieza cristales la moraleja, limpieza cristales somosaguas, limpieza cristales aticos madrid, limpieza barandillas cristal, limpieza cristales casas premium, limpieza ventanales gran formato, limpieza lucernarios y claraboyas, limpieza cristales agua pura chalet, mantenimiento cristales vivienda de lujo',
     breadcrumbLabel: 'Viviendas premium',
     faqs: [
       { q: '¿Tengo que estar en casa durante la limpieza?', a: 'No es necesario: si no vas a estar, coordinamos la visita con el personal de servicio, el conserje o la persona que nos indiques.' },

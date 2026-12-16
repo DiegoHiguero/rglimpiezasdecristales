@@ -9,7 +9,7 @@
              el vídeo en el móvil a la derecha, a toda la altura del bloque -->
         <div class="hero-panel w-100">
           <h1 class="hero-title">
-            <span class="hero-eyebrow">Limpieza de cristales en Madrid</span>
+            <span class="hero-eyebrow">Limpieza de cristales en Madrid </span>
             <span class="prof">Tan limpios que <br class="br-movil">parecen invisibles</span>
           </h1>
           <p class="textAnimation hero-sub">Oficinas, naves industriales, comercios y comunidades. También en altura, sin andamios.</p>
@@ -144,9 +144,9 @@
          Nosotros · Precios) para que el scroll al hacer click en el
          nav siempre avance hacia abajo, nunca salte hacia atrás. -->
     <HomeServicios />
+    <HomeEmpresas />
     <HomeComoTrabajo />
     <HomeGaleria />
-    <HomeEmpresas />
     <HomeSobreMi />
     <HomeTestimonios />
     <HomePrecios :card-buttons="false" />
