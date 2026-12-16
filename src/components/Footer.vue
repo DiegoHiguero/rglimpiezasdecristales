@@ -54,9 +54,9 @@
               </a>
             </li>
             <li class="ft-friend-item">
-              <a href="https://buyst.es/" target="_blank" rel="nofollow noopener noreferrer" class="ft-friend-link">
-                <img src="../assets/img/buyst-logo.png" alt="" class="ft-friend-logo ft-friend-logo--claro" />
-                <span>Buyst.es</span>
+              <a href="https://buyst.es/" target="_blank" rel="noopener" class="ft-friend-link">
+                <img src="../assets/img/buyst-logo.png" alt="Buyst, tarjeta de fidelización digital para comercios" class="ft-friend-logo ft-friend-logo--claro" />
+                <span>Buyst · Tarjeta de fidelización digital</span>
               </a>
             </li>
           </ul>
